@@ -1,0 +1,103 @@
+
+OASIS INFOBYTE - DATA ANALYTICS INTERNSHIP
+
+PROJECT 1: EXPLORATORY DATA ANALYSIS (EDA)
+ON RETAIL SALES DATA
+
+1. PROJECT OVERVIEW
+This project focuses on performing Exploratory Data Analysis
+on retail sales data to understand sales performance,
+customer demographics and product category trends.
+
+2. DATASET DESCRIPTION
+Total Records: 1000
+Total Columns: 9
+Dataset Year: 2023
+
+Dataset Columns:
+- Transaction ID
+- Date
+- Customer ID
+- Gender
+- Age
+- Product Category
+- Quantity
+- Price per Unit
+- Total Amount
+
+3. TOOLS AND TECHNOLOGIES
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+4. ANALYSIS PERFORMED
+1. Data loading and initial inspection
+2. Descriptive statistical analysis
+3. Monthly and quarterly sales analysis
+4. Customer demographic analysis
+5. Product category performance analysis
+6. Correlation analysis and heatmap
+7. Additional data visualizations
+8. Written observations and business recommendations
+
+5. KEY FINDINGS
+
+Overall Performance:
+- Total Revenue: Rs. 456000
+- Total Transactions: 1000
+- Average Transaction Value: Rs. 456
+
+Sales Trends:
+- Highest Monthly Revenue: May - Rs. 53150
+- Lowest Monthly Revenue: September - Rs. 23620
+- Highest Quarterly Revenue: Q4 - Rs. 126190
+
+Customer Analysis:
+- Female Customers: 510
+- Male Customers: 490
+- Highest Revenue Age Group: 46-55 - Rs. 100690
+
+Product Category Analysis:
+- Electronics Revenue: Rs. 156905
+- Clothing Revenue: Rs. 155580
+- Beauty Revenue: Rs. 143515
+
+Electronics generated the highest revenue, while Clothing
+recorded the highest quantity sold.
+
+Correlation Analysis:
+- Price per Unit and Total Amount: 0.852
+- Quantity and Total Amount: 0.374
+- Age and Total Amount: -0.061
+
+6. BUSINESS RECOMMENDATIONS
+1. Focus on Electronics because it generated the highest
+   category revenue.
+2. Investigate the reasons behind lower sales in September.
+3. Develop marketing strategies for different age groups.
+4. Evaluate the pricing and product mix of Clothing.
+5. Maintain gender-inclusive marketing strategies.
+
+7. LIMITATIONS
+- The dataset does not contain individual product names.
+  Therefore, individual top 10 products could not be identified.
+- The analysis is based on available 2023 transaction data.
+- Observed relationships do not establish cause and effect.
+
+8. CONCLUSION
+The Exploratory Data Analysis helped identify important
+patterns in retail sales, customer demographics, monthly
+and quarterly performance, and product categories.
+
+Electronics generated the highest revenue, May was the
+strongest sales month, and customers aged 46-55 contributed
+the highest revenue among the analyzed age groups.
+
+These insights can help a retail business evaluate sales
+performance, understand customer behavior, and plan future
+marketing and sales strategies.
+
+PROJECT STATUS: COMPLETED
