@@ -1,0 +1,1535 @@
+Customer_Name,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,Customer_Segment,Cluster
+Ahmed Ali,384,1,509.12,3,1,5,315,Big Spenders,4
+Ahmed Anderson,494,1,133.68,3,1,3,313,Others,4
+Ahmed Clark,636,2,94.28,2,3,2,232,At Risk,3
+Ahmed Dubois,23,3,105.73,5,4,2,542,Loyal Customers,1
+Ahmed Garcia,923,2,1769.48,1,3,5,135,At Risk,2
+Ahmed Harris,1030,1,598.14,1,1,5,115,Big Spenders,0
+Ahmed Hassan,264,1,162.03,4,1,3,413,Others,4
+Ahmed Jackson,275,2,247.54,4,3,4,434,Loyal Customers,3
+Ahmed Johansson,133,2,1670.1000000000001,5,3,5,535,Loyal Customers,2
+Ahmed Johnson,383,1,27.5,3,1,1,311,Others,4
+Ahmed Miller,990,1,1196.43,1,1,5,115,Big Spenders,0
+Ahmed Pereira,791,1,66.12,2,1,2,212,Others,0
+Ahmed Rodriguez,77,1,387.86,5,1,4,514,Others,4
+Ahmed Russo,108,1,179.32,5,1,3,513,Others,4
+Ahmed Santos,620,1,111.55,2,1,2,212,Others,0
+Ahmed Sharma,379,2,150.87,3,3,3,333,Loyal Customers,3
+Ahmed Singh,565,3,1583.7,2,4,5,245,At Risk,1
+Ahmed Smith,309,1,11.15,4,1,1,411,Others,4
+Ahmed Tanaka,410,1,7.03,3,1,1,311,Others,4
+Ahmed Taylor,787,2,432.71000000000004,2,3,4,234,At Risk,3
+Ahmed Thomas,383,1,659.08,3,1,5,315,Big Spenders,4
+Ahmed Thompson,909,1,240.97,1,1,4,114,Others,0
+Ahmed Weber,208,1,29.16,4,1,1,411,Others,4
+Ahmed Zhang,287,1,199.3,4,1,3,413,Others,4
+Ali Dubois,615,1,12.87,2,1,1,211,Others,0
+Ali Harris,160,2,1920.8899999999999,5,3,5,535,Loyal Customers,2
+Ali Hassan,417,1,106.82,3,1,2,312,Others,4
+Ali Jackson,10,1,85.33,5,1,2,512,Others,4
+Ali Johansson,837,2,577.5,1,3,5,135,At Risk,3
+Ali Johnson,840,1,603.09,1,1,5,115,Big Spenders,0
+Ali Jones,524,2,281.8,3,3,4,334,Loyal Customers,3
+Ali Kim,126,1,115.14,5,1,3,513,Others,4
+Ali Leroy,346,1,32.2,4,1,1,411,Others,4
+Ali Li,798,1,154.26,2,1,3,213,Others,0
+Ali Miller,114,3,825.42,5,4,5,545,Champions,1
+Ali Müller,266,1,122.8,4,1,3,413,Others,4
+Ali Oliveira,534,1,103.77,3,1,2,312,Others,4
+Ali Patel,484,1,239.2,3,1,4,314,Others,4
+Ali Rodriguez,1090,1,55.83,1,1,2,112,Others,0
+Ali Romano,772,1,16.66,2,1,1,211,Others,0
+Ali Sato,560,1,139.56,3,1,3,313,Others,0
+Ali Taylor,288,1,232.53,4,1,4,414,Others,4
+Ali Thomas,622,1,42.36,2,1,1,211,Others,0
+Ali Wang,114,2,746.33,5,3,5,535,Loyal Customers,3
+Ali Weber,737,1,273.55,2,1,4,214,Others,0
+Ali Yamamoto,64,2,260.69,5,3,4,534,Loyal Customers,3
+Amina Ali,870,1,21.34,1,1,1,111,Others,0
+Amina Anderson,193,1,11.03,4,1,1,411,Others,4
+Amina Clark,540,2,146.91,3,3,3,333,Loyal Customers,3
+Amina Harris,432,2,88.92,3,3,2,332,Loyal Customers,3
+Amina Johansson,849,2,66.96000000000001,1,3,2,132,At Risk,0
+Amina Jones,757,1,132.12,2,1,3,213,Others,0
+Amina Khan,265,1,39.65,4,1,1,411,Others,4
+Amina Nilsson,116,1,142.31,5,1,3,513,Others,4
+Amina Romano,535,1,20.12,3,1,1,311,Others,4
+Amina Russo,586,1,224.54,2,1,4,214,Others,0
+Amina Sharma,132,1,10.91,5,1,1,511,Others,4
+Amina Singh,254,1,466.65,4,1,4,414,Others,4
+Amina Smith,18,1,69.66,5,1,2,512,Others,4
+Amina Tanaka,214,1,20.23,4,1,1,411,Others,4
+Amina Taylor,197,3,338.36,4,4,4,444,Champions,1
+Amina Thomas,499,1,108.66,3,1,2,312,Others,4
+Amina Wang,491,1,103.74,3,1,2,312,Others,4
+Amir Ali,263,2,219.52,4,3,4,434,Loyal Customers,3
+Amir Anderson,461,1,120.95,3,1,3,313,Others,4
+Amir Brown,127,1,1319.0,5,1,5,515,Big Spenders,2
+Amir Chen,936,1,585.15,1,1,5,115,Big Spenders,0
+Amir Dubois,104,1,7.95,5,1,1,511,Others,4
+Amir Ferrari,101,1,71.74,5,1,2,512,Others,4
+Amir Garcia,703,2,1469.12,2,3,5,235,At Risk,2
+Amir Hassan,571,2,293.97,2,3,4,234,At Risk,3
+Amir Johansson,407,1,35.42,3,1,1,311,Others,4
+Amir Khan,651,2,1142.43,2,3,5,235,At Risk,2
+Amir Laurent,761,1,917.09,2,1,5,215,Big Spenders,0
+Amir Li,607,1,754.02,2,1,5,215,Big Spenders,0
+Amir Moreau,474,1,86.26,3,1,2,312,Others,4
+Amir Oliveira,1079,1,1501.15,1,1,5,115,Big Spenders,2
+Amir Park,810,1,31.5,2,1,1,211,Others,0
+Amir Rodriguez,345,1,239.7,4,1,4,414,Others,4
+Amir Singh,882,1,30.49,1,1,1,111,Others,0
+Amir Smith,512,1,228.99,3,1,4,314,Others,4
+Amir Tanaka,82,1,89.48,5,1,2,512,Others,4
+Amir Taylor,313,1,138.89,4,1,3,413,Others,4
+Amir Thompson,153,2,614.55,5,3,5,535,Loyal Customers,3
+Amir Wang,633,1,11.3,2,1,1,211,Others,0
+Amir Williams,86,1,543.78,5,1,5,515,Big Spenders,4
+Amir Yamamoto,179,2,170.36999999999998,4,3,3,433,Loyal Customers,3
+Ava Clark,197,3,306.87,4,4,4,444,Champions,1
+Ava Ferrari,1003,1,264.38,1,1,4,114,Others,0
+Ava Fischer,129,3,1739.6200000000001,5,4,5,545,Champions,1
+Ava Garcia,756,1,109.76,2,1,2,212,Others,0
+Ava Harris,600,1,148.04,2,1,3,213,Others,0
+Ava Jones,1058,1,174.28,1,1,3,113,Others,0
+Ava Laurent,21,1,73.52,5,1,2,512,Others,4
+Ava Li,752,1,17.47,2,1,1,211,Others,0
+Ava Martinez,1066,1,24.65,1,1,1,111,Others,0
+Ava Miller,431,1,244.2,3,1,4,314,Others,4
+Ava Oliveira,217,1,162.05,4,1,3,413,Others,4
+Ava Patel,559,1,64.87,3,1,2,312,Others,0
+Ava Rodriguez,401,1,21.0,3,1,1,311,Others,4
+Ava Rossi,88,2,278.23,5,3,4,534,Loyal Customers,3
+Ava Yamamoto,217,2,192.3,4,3,3,433,Loyal Customers,3
+Ayumi Ahmed,964,1,1438.39,1,1,5,115,Big Spenders,2
+Ayumi Ali,825,1,79.98,1,1,2,112,Others,0
+Ayumi Clark,307,1,479.86,4,1,5,415,Big Spenders,4
+Ayumi Dubois,1,1,619.37,5,1,5,515,Big Spenders,4
+Ayumi Ferrari,1091,1,61.04,1,1,2,112,Others,0
+Ayumi Garcia,800,2,160.88,2,3,3,233,At Risk,3
+Ayumi Harris,240,2,489.01,4,3,5,435,Loyal Customers,3
+Ayumi Johnson,1009,1,385.36,1,1,4,114,Others,0
+Ayumi Khan,365,2,725.33,3,3,5,335,Loyal Customers,3
+Ayumi Kumar,756,1,54.37,2,1,2,212,Others,0
+Ayumi Laurent,418,1,577.02,3,1,5,315,Big Spenders,4
+Ayumi Martin,856,1,28.39,1,1,1,111,Others,0
+Ayumi Martinez,716,2,1131.45,2,3,5,235,At Risk,2
+Ayumi Miller,637,1,37.26,2,1,1,211,Others,0
+Ayumi Moreau,546,1,16.8,3,1,1,311,Others,0
+Ayumi Nilsson,1050,1,48.95,1,1,2,112,Others,0
+Ayumi Pereira,324,1,22.48,4,1,1,411,Others,4
+Ayumi Robinson,407,2,426.26,3,3,4,334,Loyal Customers,3
+Ayumi Romano,185,1,87.36,4,1,2,412,Others,4
+Ayumi Russo,4,1,41.13,5,1,1,511,Others,4
+Ayumi Singh,54,2,801.33,5,3,5,535,Loyal Customers,3
+Ayumi Smith,328,1,49.91,4,1,2,412,Others,4
+Ayumi Suzuki,723,2,99.42999999999999,2,3,2,232,At Risk,3
+Ayumi Tanaka,737,2,82.87,2,3,2,232,At Risk,3
+Ayumi Taylor,380,1,251.52,3,1,4,314,Others,4
+Ayumi Thomas,473,1,375.0,3,1,4,314,Others,4
+Ayumi White,181,2,168.16000000000003,4,3,3,433,Loyal Customers,3
+Ayumi Zhang,219,1,810.88,4,1,5,415,Big Spenders,4
+Barbara Ali,584,3,460.7,2,4,4,244,At Risk,1
+Barbara Davis,716,3,552.83,2,4,5,245,At Risk,1
+Barbara Dubois,562,1,192.38,2,1,3,213,Others,0
+Barbara Fischer,222,1,25.88,4,1,1,411,Others,4
+Barbara Hassan,873,1,513.13,1,1,5,115,Big Spenders,0
+Barbara Johnson,383,1,22.8,3,1,1,311,Others,4
+Barbara Jones,1,2,175.85,5,3,3,533,Loyal Customers,3
+Barbara Khan,354,1,52.98,3,1,2,312,Others,4
+Barbara Leroy,1023,1,109.88,1,1,2,112,Others,0
+Barbara Miller,428,1,74.71,3,1,2,312,Others,4
+Barbara Moreau,427,1,34.7,3,1,1,311,Others,4
+Barbara Nilsson,620,1,314.72,2,1,4,214,Others,0
+Barbara Robinson,156,1,291.9,5,1,4,514,Others,4
+Barbara Rossi,947,1,35.7,1,1,1,111,Others,0
+Barbara Russo,1012,1,69.03,1,1,2,112,Others,0
+Barbara Sato,655,1,555.27,2,1,5,215,Big Spenders,0
+Barbara Sharma,340,3,591.9300000000001,4,4,5,445,Champions,1
+Barbara Singh,340,1,557.76,4,1,5,415,Big Spenders,4
+Barbara Suzuki,986,1,617.58,1,1,5,115,Big Spenders,0
+Barbara Thomas,989,1,609.39,1,1,5,115,Big Spenders,0
+Barbara Weber,230,2,145.51,4,3,3,433,Loyal Customers,3
+Barbara White,235,1,34.06,4,1,1,411,Others,4
+Barbara Williams,13,1,147.96,5,1,3,513,Others,4
+Carlos Ahmed,724,1,47.57,2,1,2,212,Others,0
+Carlos Ali,272,2,78.98,4,3,2,432,Loyal Customers,3
+Carlos Anderson,1009,1,183.12,1,1,3,113,Others,0
+Carlos Davis,427,1,97.81,3,1,2,312,Others,4
+Carlos Dubois,927,1,63.27,1,1,2,112,Others,0
+Carlos Ferrari,209,2,1786.34,4,3,5,435,Loyal Customers,2
+Carlos Jackson,191,1,60.48,4,1,2,412,Others,4
+Carlos Jones,282,1,47.2,4,1,2,412,Others,4
+Carlos Martinez,665,1,55.14,2,1,2,212,Others,0
+Carlos Patel,459,1,88.94,3,1,2,312,Others,4
+Carlos Robinson,613,1,109.09,2,1,2,212,Others,0
+Carlos Rodriguez,22,2,610.24,5,3,5,535,Loyal Customers,3
+Carlos Santos,822,1,112.12,1,1,2,112,Others,0
+Carlos Schmidt,555,2,51.41,3,3,2,332,Loyal Customers,3
+Carlos Sharma,145,3,418.67,5,4,4,544,Champions,1
+Carlos Smith,1013,1,335.28,1,1,4,114,Others,0
+Carlos Tanaka,172,1,2051.57,4,1,5,415,Big Spenders,2
+Carlos Thomas,9,2,151.44,5,3,3,533,Loyal Customers,3
+Carlos Thompson,561,1,203.59,2,1,3,213,Others,0
+Carlos Wang,988,1,199.03,1,1,3,113,Others,0
+Carlos Yamamoto,472,1,20.04,3,1,1,311,Others,4
+Chen Ali,173,1,105.71,4,1,2,412,Others,4
+Chen Anderson,512,1,196.42,3,1,3,313,Others,4
+Chen Chen,100,1,260.89,5,1,4,514,Others,4
+Chen Dubois,645,1,32.69,2,1,1,211,Others,0
+Chen Garcia,686,2,74.96000000000001,2,3,2,232,At Risk,3
+Chen Johansson,728,1,222.26,2,1,4,214,Others,0
+Chen Johnson,892,1,120.72,1,1,3,113,Others,0
+Chen Jones,910,1,776.28,1,1,5,115,Big Spenders,0
+Chen Khan,185,1,16.16,4,1,1,411,Others,4
+Chen Laurent,1071,1,159.19,1,1,3,113,Others,0
+Chen Martin,190,2,100.24,4,3,2,432,Loyal Customers,3
+Chen Martinez,98,1,98.69,5,1,2,512,Others,4
+Chen Miller,929,1,197.88,1,1,3,113,Others,0
+Chen Nilsson,760,1,159.64,2,1,3,213,Others,0
+Chen Patel,24,5,1470.07,5,5,5,555,Champions,1
+Chen Rodriguez,855,1,34.92,1,1,1,111,Others,0
+Chen Romano,300,2,207.08,4,3,3,433,Loyal Customers,3
+Chen Rossi,212,2,22.15,4,3,1,431,Loyal Customers,3
+Chen Santos,248,2,256.72,4,3,4,434,Loyal Customers,3
+Chen Singh,1075,1,99.69,1,1,2,112,Others,0
+Chen Smith,943,1,148.31,1,1,3,113,Others,0
+Chen Tanaka,79,2,236.85,5,3,4,534,Loyal Customers,3
+Chen Taylor,8,1,71.31,5,1,2,512,Others,4
+Chen Thompson,702,2,270.46,2,3,4,234,At Risk,3
+Christopher Ahmed,229,1,16.15,4,1,1,411,Others,4
+Christopher Brown,510,2,180.93,3,3,3,333,Loyal Customers,3
+Christopher Chen,178,2,133.74,4,3,3,433,Loyal Customers,3
+Christopher Clark,332,1,56.36,4,1,2,412,Others,4
+Christopher Davis,76,2,1016.5899999999999,5,3,5,535,Loyal Customers,3
+Christopher Fischer,426,1,16.58,3,1,1,311,Others,4
+Christopher Harris,244,2,120.17999999999999,4,3,3,433,Loyal Customers,3
+Christopher Hassan,214,1,1202.53,4,1,5,415,Big Spenders,2
+Christopher Jackson,355,1,121.72,3,1,3,313,Others,4
+Christopher Johansson,1084,1,914.43,1,1,5,115,Big Spenders,0
+Christopher Jones,240,1,489.74,4,1,5,415,Big Spenders,4
+Christopher Khan,207,2,442.95000000000005,4,3,4,434,Loyal Customers,3
+Christopher Leroy,515,2,1094.01,3,3,5,335,Loyal Customers,3
+Christopher Martinez,341,1,173.45,4,1,3,413,Others,4
+Christopher Miller,410,1,41.58,3,1,1,311,Others,4
+Christopher Müller,482,1,187.47,3,1,3,313,Others,4
+Christopher Park,170,2,286.33,4,3,4,434,Loyal Customers,3
+Christopher Robinson,935,1,245.08,1,1,4,114,Others,0
+Christopher Rodriguez,107,1,371.64,5,1,4,514,Others,4
+Christopher Romano,38,1,1197.9,5,1,5,515,Big Spenders,2
+Christopher Rossi,880,1,85.18,1,1,2,112,Others,0
+Christopher Schmidt,521,1,198.38,3,1,3,313,Others,4
+Christopher Tanaka,248,1,114.37,4,1,3,413,Others,4
+Christopher Taylor,966,1,121.2,1,1,3,113,Others,0
+Christopher Thompson,814,1,235.92,2,1,4,214,Others,0
+Christopher White,67,1,983.4,5,1,5,515,Big Spenders,4
+Christopher Williams,863,1,286.17,1,1,4,114,Others,0
+Clara Ali,377,1,71.08,3,1,2,312,Others,4
+Clara Brown,161,1,19.73,5,1,1,511,Others,4
+Clara Clark,872,1,52.81,1,1,2,112,Others,0
+Clara Costa,311,1,36.29,4,1,1,411,Others,4
+Clara Dubois,165,1,230.66,5,1,4,514,Others,4
+Clara Fischer,45,1,22.8,5,1,1,511,Others,4
+Clara Garcia,272,2,112.22,4,3,2,432,Loyal Customers,3
+Clara Hassan,36,2,360.17,5,3,4,534,Loyal Customers,3
+Clara Jackson,959,1,297.23,1,1,4,114,Others,0
+Clara Johnson,664,1,26.25,2,1,1,211,Others,0
+Clara Laurent,349,1,409.32,3,1,4,314,Others,4
+Clara Leroy,525,1,156.1,3,1,3,313,Others,4
+Clara Martin,172,1,192.45,4,1,3,413,Others,4
+Clara Martinez,191,1,120.43,4,1,3,413,Others,4
+Clara Miller,406,3,1362.28,3,4,5,345,Loyal Customers,1
+Clara Moreau,204,1,66.9,4,1,2,412,Others,4
+Clara Müller,379,1,2538.5,3,1,5,315,Big Spenders,2
+Clara Nilsson,902,1,16.48,1,1,1,111,Others,0
+Clara Oliveira,988,1,291.24,1,1,4,114,Others,0
+Clara Robinson,121,2,358.24,5,3,4,534,Loyal Customers,3
+Clara Rodriguez,705,1,141.77,2,1,3,213,Others,0
+Clara Romano,586,2,222.13,2,3,4,234,At Risk,3
+Clara Santos,951,1,45.14,1,1,1,111,Others,0
+Clara Sato,701,1,56.28,2,1,2,212,Others,0
+Clara Schmidt,482,1,68.85,3,1,2,312,Others,4
+Clara Sharma,179,1,432.8,4,1,4,414,Others,4
+Clara Singh,627,1,20.08,2,1,1,211,Others,0
+Clara Smith,1082,1,37.16,1,1,1,111,Others,0
+Clara Tanaka,545,2,90.89,3,3,2,332,Loyal Customers,3
+Clara Taylor,1094,1,105.16,1,1,2,112,Others,0
+Clara Williams,894,1,101.04,1,1,2,112,Others,0
+David Anderson,1070,1,424.26,1,1,4,114,Others,0
+David Chen,254,1,18.14,4,1,1,411,Others,4
+David Clark,851,1,603.9,1,1,5,115,Big Spenders,0
+David Fischer,236,1,1399.84,4,1,5,415,Big Spenders,2
+David Garcia,531,1,1616.1,3,1,5,315,Big Spenders,2
+David Harris,1030,1,53.77,1,1,2,112,Others,0
+David Johansson,270,1,626.39,4,1,5,415,Big Spenders,4
+David Kumar,192,1,51.63,4,1,2,412,Others,4
+David Laurent,587,1,38.74,2,1,1,211,Others,0
+David Leroy,740,1,120.46,2,1,3,213,Others,0
+David Nilsson,169,1,170.26,4,1,3,413,Others,4
+David Park,265,1,329.91,4,1,4,414,Others,4
+David Rodriguez,431,1,236.93,3,1,4,314,Others,4
+David Rossi,363,1,624.38,3,1,5,315,Big Spenders,4
+David Schmidt,427,1,507.0,3,1,5,315,Big Spenders,4
+David Smith,233,3,151.6,4,4,3,443,Loyal Customers,1
+David Suzuki,482,1,257.67,3,1,4,314,Others,4
+David Thompson,900,1,193.41,1,1,3,113,Others,0
+David White,753,1,14.32,2,1,1,211,Others,0
+David Williams,90,1,96.88,5,1,2,512,Others,4
+Diego Anderson,749,1,31.05,2,1,1,211,Others,0
+Diego Davis,897,1,49.18,1,1,2,112,Others,0
+Diego Ferrari,98,1,59.15,5,1,2,512,Others,4
+Diego Harris,844,1,77.47,1,1,2,112,Others,0
+Diego Hassan,770,1,14.93,2,1,1,211,Others,0
+Diego Jackson,964,1,225.25,1,1,4,114,Others,0
+Diego Johansson,454,2,198.23,3,3,3,333,Loyal Customers,3
+Diego Jones,791,1,27.49,2,1,1,211,Others,0
+Diego Kim,354,2,790.03,3,3,5,335,Loyal Customers,3
+Diego Li,208,1,50.04,4,1,2,412,Others,4
+Diego Miller,116,2,587.9100000000001,5,3,5,535,Loyal Customers,3
+Diego Nilsson,728,1,11.89,2,1,1,211,Others,0
+Diego Pereira,820,1,178.65,1,1,3,113,Others,0
+Diego Robinson,787,1,433.33,2,1,4,214,Others,0
+Diego Rossi,271,1,76.01,4,1,2,412,Others,4
+Diego Russo,165,1,865.13,5,1,5,515,Big Spenders,4
+Diego Schmidt,580,2,496.22,2,3,5,235,At Risk,3
+Diego Sharma,114,1,61.82,5,1,2,512,Others,4
+Diego Suzuki,60,2,751.29,5,3,5,535,Loyal Customers,3
+Diego Thomas,491,2,433.86,3,3,4,334,Loyal Customers,3
+Diego Weber,266,1,514.8,4,1,5,415,Big Spenders,4
+Diego Williams,44,1,292.5,5,1,4,514,Others,4
+Elizabeth Ahmed,1030,1,336.94,1,1,4,114,Others,0
+Elizabeth Chen,476,1,198.36,3,1,3,313,Others,4
+Elizabeth Dubois,754,1,198.4,2,1,3,213,Others,0
+Elizabeth Fischer,11,2,245.22,5,3,4,534,Loyal Customers,3
+Elizabeth Garcia,79,1,17.49,5,1,1,511,Others,4
+Elizabeth Harris,743,2,411.78999999999996,2,3,4,234,At Risk,3
+Elizabeth Johansson,796,1,689.29,2,1,5,215,Big Spenders,0
+Elizabeth Johnson,188,2,783.03,4,3,5,435,Loyal Customers,3
+Elizabeth Leroy,387,1,1608.71,3,1,5,315,Big Spenders,2
+Elizabeth Martin,838,1,109.35,1,1,2,112,Others,0
+Elizabeth Miller,123,1,504.5,5,1,5,515,Big Spenders,4
+Elizabeth Moreau,1036,1,402.64,1,1,4,114,Others,0
+Elizabeth Müller,2,1,969.81,5,1,5,515,Big Spenders,4
+Elizabeth Park,182,1,127.22,4,1,3,413,Others,4
+Elizabeth Patel,434,1,38.24,3,1,1,311,Others,4
+Elizabeth Santos,171,1,28.3,4,1,1,411,Others,4
+Elizabeth Sato,889,1,303.6,1,1,4,114,Others,0
+Elizabeth Schmidt,68,2,1303.05,5,3,5,535,Loyal Customers,2
+Elizabeth Sharma,664,1,115.4,2,1,3,213,Others,0
+Elizabeth Singh,506,2,86.0,3,3,2,332,Loyal Customers,3
+Elizabeth Taylor,177,2,185.6,4,3,3,433,Loyal Customers,3
+Elizabeth Wang,420,1,232.74,3,1,4,314,Others,4
+Elizabeth Weber,755,1,425.44,2,1,4,214,Others,0
+Elizabeth Williams,131,3,499.93999999999994,5,4,5,545,Champions,1
+Elizabeth Zhang,101,1,110.16,5,1,2,512,Others,4
+Emma Anderson,281,1,120.94,4,1,3,413,Others,4
+Emma Brown,1008,1,81.35,1,1,2,112,Others,0
+Emma Chen,268,1,39.08,4,1,1,411,Others,4
+Emma Clark,328,1,35.8,4,1,1,411,Others,4
+Emma Dubois,304,2,251.33,4,3,4,434,Loyal Customers,3
+Emma Jackson,783,1,177.94,2,1,3,213,Others,0
+Emma Johansson,959,1,24.6,1,1,1,111,Others,0
+Emma Johnson,92,3,533.21,5,4,5,545,Champions,1
+Emma Jones,196,1,683.82,4,1,5,415,Big Spenders,4
+Emma Kim,182,2,190.07,4,3,3,433,Loyal Customers,3
+Emma Laurent,31,1,14.55,5,1,1,511,Others,4
+Emma Martin,226,1,1158.57,4,1,5,415,Big Spenders,2
+Emma Martinez,825,1,124.47,1,1,3,113,Others,0
+Emma Miller,63,1,306.95,5,1,4,514,Others,4
+Emma Moreau,662,1,369.25,2,1,4,214,Others,0
+Emma Müller,350,2,455.73,3,3,4,334,Loyal Customers,3
+Emma Nilsson,584,1,136.65,2,1,3,213,Others,0
+Emma Oliveira,1056,1,137.97,1,1,3,113,Others,0
+Emma Pereira,923,2,496.75,1,3,5,135,At Risk,0
+Emma Romano,270,1,219.67,4,1,4,414,Others,4
+Emma Sato,148,1,25.92,5,1,1,511,Others,4
+Emma Sharma,169,2,350.83,4,3,4,434,Loyal Customers,3
+Emma Suzuki,35,2,70.33000000000001,5,3,2,532,Loyal Customers,3
+Emma Tanaka,571,1,67.22,2,1,2,212,Others,0
+Emma Thompson,45,1,35.85,5,1,1,511,Others,4
+Emma Wang,126,2,321.67999999999995,5,3,4,534,Loyal Customers,3
+Emma Weber,582,1,55.26,2,1,2,212,Others,0
+Emma Zhang,940,1,29.91,1,1,1,111,Others,0
+Ethan Chen,95,2,140.31,5,3,3,533,Loyal Customers,3
+Ethan Clark,810,1,19.51,2,1,1,211,Others,0
+Ethan Hassan,1041,1,60.25,1,1,2,112,Others,0
+Ethan Johnson,384,2,364.29999999999995,3,3,4,334,Loyal Customers,3
+Ethan Jones,207,1,99.48,4,1,2,412,Others,4
+Ethan Khan,768,1,217.19,2,1,4,214,Others,0
+Ethan Kim,869,1,50.75,1,1,2,112,Others,0
+Ethan Kumar,596,1,219.71,2,1,4,214,Others,0
+Ethan Li,313,2,261.18,4,3,4,434,Loyal Customers,3
+Ethan Moreau,398,1,52.9,3,1,2,312,Others,4
+Ethan Park,935,1,1682.35,1,1,5,115,Big Spenders,2
+Ethan Rodriguez,860,1,133.27,1,1,3,113,Others,0
+Ethan Santos,165,1,28.85,5,1,1,511,Others,4
+Ethan Sato,421,1,1645.59,3,1,5,315,Big Spenders,2
+Ethan Thomas,171,1,138.21,4,1,3,413,Others,4
+Ethan Wang,144,2,490.67,5,3,5,535,Loyal Customers,3
+Ethan Williams,485,1,224.52,3,1,4,314,Others,4
+Ethan Yamamoto,850,1,6.44,1,1,1,111,Others,0
+Fatima Brown,791,1,120.63,2,1,3,213,Others,0
+Fatima Costa,897,1,146.0,1,1,3,113,Others,0
+Fatima Davis,233,1,56.7,4,1,2,412,Others,4
+Fatima Ferrari,761,1,352.3,2,1,4,214,Others,0
+Fatima Fischer,44,2,600.76,5,3,5,535,Loyal Customers,3
+Fatima Jackson,925,1,123.73,1,1,3,113,Others,0
+Fatima Johnson,121,1,286.32,5,1,4,514,Others,4
+Fatima Jones,699,1,88.43,2,1,2,212,Others,0
+Fatima Kim,797,1,11.38,2,1,1,211,Others,0
+Fatima Kumar,1029,1,90.68,1,1,2,112,Others,0
+Fatima Laurent,963,1,52.98,1,1,2,112,Others,0
+Fatima Li,96,2,1798.6299999999999,5,3,5,535,Loyal Customers,2
+Fatima Martin,824,1,236.04,1,1,4,114,Others,0
+Fatima Müller,276,1,66.13,4,1,2,412,Others,4
+Fatima Patel,775,2,85.82,2,3,2,232,At Risk,3
+Fatima Robinson,549,1,51.14,3,1,2,312,Others,0
+Fatima Rossi,1036,1,24.66,1,1,1,111,Others,0
+Fatima Singh,427,3,1896.67,3,4,5,345,Loyal Customers,2
+Fatima Smith,57,3,611.5,5,4,5,545,Champions,1
+Fatima Suzuki,1043,2,238.71,1,3,4,134,At Risk,0
+Fatima Wang,843,1,27.0,1,1,1,111,Others,0
+Fatima Weber,98,1,56.81,5,1,2,512,Others,4
+Fatima Williams,432,4,629.87,3,5,5,355,Loyal Customers,1
+Fatima Yamamoto,238,2,205.45,4,3,3,433,Loyal Customers,3
+Fatima Zhang,95,2,125.88,5,3,3,533,Loyal Customers,3
+Felix Ahmed,545,1,105.62,3,1,2,312,Others,0
+Felix Costa,885,1,308.8,1,1,4,114,Others,0
+Felix Davis,742,1,98.38,2,1,2,212,Others,0
+Felix Fischer,73,1,15.05,5,1,1,511,Others,4
+Felix Hassan,932,1,5.68,1,1,1,111,Others,0
+Felix Johansson,1047,1,18.57,1,1,1,111,Others,0
+Felix Kim,819,1,467.28,1,1,4,114,Others,0
+Felix Laurent,760,2,70.03,2,3,2,232,At Risk,3
+Felix Leroy,141,1,53.69,5,1,2,512,Others,4
+Felix Miller,986,1,54.74,1,1,2,112,Others,0
+Felix Moreau,1041,1,13.7,1,1,1,111,Others,0
+Felix Müller,642,2,518.98,2,3,5,235,At Risk,3
+Felix Park,1015,1,275.32,1,1,4,114,Others,0
+Felix Patel,205,1,120.16,4,1,3,413,Others,4
+Felix Pereira,195,1,22.64,4,1,1,411,Others,4
+Felix Robinson,83,1,445.31,5,1,4,514,Others,4
+Felix Rodriguez,1091,1,28.56,1,1,1,111,Others,0
+Felix Romano,411,2,116.72,3,3,3,333,Loyal Customers,3
+Felix Santos,1020,1,825.97,1,1,5,115,Big Spenders,0
+Felix Schmidt,494,1,119.17,3,1,3,313,Others,4
+Felix Singh,36,1,45.56,5,1,2,512,Others,4
+Felix Smith,83,4,605.4499999999999,5,5,5,555,Champions,1
+Felix Taylor,715,1,21.31,2,1,1,211,Others,0
+Felix Thomas,1092,1,1058.14,1,1,5,115,Big Spenders,0
+Felix Thompson,1045,1,2835.36,1,1,5,115,Big Spenders,2
+Felix White,510,2,467.46,3,3,4,334,Loyal Customers,3
+Felix Yamamoto,1059,1,346.74,1,1,4,114,Others,0
+Giulia Ali,1037,1,270.58,1,1,4,114,Others,0
+Giulia Anderson,674,2,38.52,2,3,1,231,At Risk,3
+Giulia Brown,431,2,127.95,3,3,3,333,Loyal Customers,3
+Giulia Dubois,907,1,6.62,1,1,1,111,Others,0
+Giulia Garcia,86,1,8.33,5,1,1,511,Others,4
+Giulia Harris,62,1,391.54,5,1,4,514,Others,4
+Giulia Johansson,370,1,1667.44,3,1,5,315,Big Spenders,2
+Giulia Johnson,746,2,623.79,2,3,5,235,At Risk,3
+Giulia Khan,820,1,25.92,1,1,1,111,Others,0
+Giulia Leroy,1059,1,8.96,1,1,1,111,Others,0
+Giulia Li,432,1,104.5,3,1,2,312,Others,4
+Giulia Miller,251,2,662.12,4,3,5,435,Loyal Customers,3
+Giulia Müller,199,1,47.48,4,1,2,412,Others,4
+Giulia Nilsson,653,1,149.59,2,1,3,213,Others,0
+Giulia Oliveira,76,1,53.72,5,1,2,512,Others,4
+Giulia Pereira,873,1,18.19,1,1,1,111,Others,0
+Giulia Rodriguez,340,1,253.6,4,1,4,414,Others,4
+Giulia Rossi,775,1,590.48,2,1,5,215,Big Spenders,0
+Giulia Russo,169,1,36.18,4,1,1,411,Others,4
+Giulia Singh,292,1,17.18,4,1,1,411,Others,4
+Giulia Smith,269,1,77.03,4,1,2,412,Others,4
+Giulia Taylor,292,2,274.26,4,3,4,434,Loyal Customers,3
+Giulia White,276,1,225.85,4,1,4,414,Others,4
+Giulia Williams,752,1,110.59,2,1,2,212,Others,0
+Giulia Yamamoto,449,1,73.69,3,1,2,312,Others,4
+Hanna Ahmed,1054,1,480.78,1,1,5,115,Big Spenders,0
+Hanna Ali,517,1,49.44,3,1,2,312,Others,4
+Hanna Brown,655,1,17.14,2,1,1,211,Others,0
+Hanna Davis,948,1,66.32,1,1,2,112,Others,0
+Hanna Dubois,736,1,237.44,2,1,4,214,Others,0
+Hanna Ferrari,58,1,41.28,5,1,1,511,Others,4
+Hanna Fischer,178,1,51.02,4,1,2,412,Others,4
+Hanna Hassan,59,1,596.92,5,1,5,515,Big Spenders,4
+Hanna Johnson,791,1,1449.74,2,1,5,215,Big Spenders,2
+Hanna Jones,1015,1,3813.98,1,1,5,115,Big Spenders,2
+Hanna Khan,839,1,50.8,1,1,2,112,Others,0
+Hanna Kim,582,1,14.73,2,1,1,211,Others,0
+Hanna Kumar,816,1,62.53,2,1,2,212,Others,0
+Hanna Leroy,2,2,66.58,5,3,2,532,Loyal Customers,3
+Hanna Li,258,1,61.73,4,1,2,412,Others,4
+Hanna Martinez,16,1,22.64,5,1,1,511,Others,4
+Hanna Müller,656,1,561.48,2,1,5,215,Big Spenders,0
+Hanna Nilsson,228,1,19.62,4,1,1,411,Others,4
+Hanna Park,162,1,235.68,5,1,4,514,Others,4
+Hanna Robinson,593,1,127.58,2,1,3,213,Others,0
+Hanna Rodriguez,245,1,232.77,4,1,4,414,Others,4
+Hanna Rossi,874,1,34.92,1,1,1,111,Others,0
+Hanna Santos,843,1,134.94,1,1,3,113,Others,0
+Hanna Sato,127,3,353.04,5,4,4,544,Champions,1
+Hanna Sharma,418,1,1236.1,3,1,5,315,Big Spenders,2
+Hanna Taylor,723,1,577.59,2,1,5,215,Big Spenders,0
+Hanna Thomas,433,1,164.85,3,1,3,313,Others,4
+Hanna Weber,342,2,860.85,4,3,5,435,Loyal Customers,3
+Hanna White,541,1,143.57,3,1,3,313,Others,4
+Hanna Williams,302,1,241.47,4,1,4,414,Others,4
+Hanna Yamamoto,821,1,1378.26,1,1,5,115,Big Spenders,2
+Hans Ali,281,1,72.35,4,1,2,412,Others,4
+Hans Anderson,493,2,174.69,3,3,3,333,Loyal Customers,3
+Hans Chen,1061,1,179.48,1,1,3,113,Others,0
+Hans Costa,242,2,435.78,4,3,4,434,Loyal Customers,3
+Hans Ferrari,191,1,16.31,4,1,1,411,Others,4
+Hans Fischer,539,2,468.86,3,3,4,334,Loyal Customers,3
+Hans Harris,645,1,505.77,2,1,5,215,Big Spenders,0
+Hans Hassan,514,1,92.21,3,1,2,312,Others,4
+Hans Johnson,509,3,393.17999999999995,3,4,4,344,Loyal Customers,1
+Hans Khan,230,1,86.45,4,1,2,412,Others,4
+Hans Kim,1056,1,138.69,1,1,3,113,Others,0
+Hans Kumar,256,2,107.59,4,3,2,432,Loyal Customers,3
+Hans Laurent,99,2,114.77000000000001,5,3,3,533,Loyal Customers,3
+Hans Martin,759,1,111.88,2,1,2,212,Others,0
+Hans Martinez,693,1,2264.35,2,1,5,215,Big Spenders,2
+Hans Miller,413,2,682.79,3,3,5,335,Loyal Customers,3
+Hans Müller,297,2,438.15999999999997,4,3,4,434,Loyal Customers,3
+Hans Oliveira,128,1,14.83,5,1,1,511,Others,4
+Hans Park,488,1,125.56,3,1,3,313,Others,4
+Hans Patel,280,2,743.06,4,3,5,435,Loyal Customers,3
+Hans Robinson,752,1,79.09,2,1,2,212,Others,0
+Hans Rossi,66,2,470.72,5,3,4,534,Loyal Customers,3
+Hans Santos,1009,1,53.53,1,1,2,112,Others,0
+Hans Sato,59,1,932.25,5,1,5,515,Big Spenders,4
+Hans Schmidt,551,1,112.4,3,1,3,313,Others,0
+Hans Sharma,260,1,454.06,4,1,4,414,Others,4
+Hans Singh,901,1,582.95,1,1,5,115,Big Spenders,0
+Hans Smith,848,1,22.68,1,1,1,111,Others,0
+Hans Wang,56,1,6.66,5,1,1,511,Others,4
+Hans White,522,1,50.0,3,1,2,312,Others,4
+Hans Yamamoto,938,1,147.71,1,1,3,113,Others,0
+Hans Zhang,264,1,26.73,4,1,1,411,Others,4
+Ingrid Clark,226,2,38.129999999999995,4,3,1,431,Loyal Customers,3
+Ingrid Davis,233,2,109.72,4,3,2,432,Loyal Customers,3
+Ingrid Jackson,69,1,749.59,5,1,5,515,Big Spenders,4
+Ingrid Khan,911,1,54.23,1,1,2,112,Others,0
+Ingrid Laurent,489,1,109.65,3,1,2,312,Others,4
+Ingrid Li,15,1,52.93,5,1,2,512,Others,4
+Ingrid Martin,493,1,19.03,3,1,1,311,Others,4
+Ingrid Martinez,435,1,446.69,3,1,4,314,Others,4
+Ingrid Moreau,816,1,36.63,2,1,1,211,Others,0
+Ingrid Müller,595,1,42.23,2,1,1,211,Others,0
+Ingrid Nilsson,137,1,378.65,5,1,4,514,Others,4
+Ingrid Pereira,168,1,1044.2,4,1,5,415,Big Spenders,4
+Ingrid Robinson,250,1,172.2,4,1,3,413,Others,4
+Ingrid Romano,224,1,835.43,4,1,5,415,Big Spenders,4
+Ingrid Santos,376,1,6.13,3,1,1,311,Others,4
+Ingrid Sato,422,1,84.5,3,1,2,312,Others,4
+Ingrid Schmidt,1040,1,493.8,1,1,5,115,Big Spenders,0
+Ingrid Suzuki,13,1,88.6,5,1,2,512,Others,4
+Ingrid Wang,96,1,83.98,5,1,2,512,Others,4
+Ingrid Weber,841,1,456.7,1,1,4,114,Others,0
+Ingrid White,474,1,12.55,3,1,1,311,Others,4
+Ingrid Williams,302,1,655.88,4,1,5,415,Big Spenders,4
+Ingrid Yamamoto,391,1,12.35,3,1,1,311,Others,4
+Ingrid Zhang,10,2,801.0899999999999,5,3,5,535,Loyal Customers,3
+Isabella Ahmed,932,1,86.2,1,1,2,112,Others,0
+Isabella Anderson,737,1,40.18,2,1,1,211,Others,0
+Isabella Davis,334,1,150.02,4,1,3,413,Others,4
+Isabella Ferrari,473,1,133.15,3,1,3,313,Others,4
+Isabella Harris,767,1,122.35,2,1,3,213,Others,0
+Isabella Jackson,315,2,165.98999999999998,4,3,3,433,Loyal Customers,3
+Isabella Johansson,472,2,256.55,3,3,4,334,Loyal Customers,3
+Isabella Johnson,743,1,340.88,2,1,4,214,Others,0
+Isabella Jones,463,1,156.7,3,1,3,313,Others,4
+Isabella Khan,107,1,660.62,5,1,5,515,Big Spenders,4
+Isabella Kumar,919,1,19.19,1,1,1,111,Others,0
+Isabella Laurent,620,1,3.42,2,1,1,211,Others,0
+Isabella Li,813,1,72.24,2,1,2,212,Others,0
+Isabella Martin,1022,1,29.18,1,1,1,111,Others,0
+Isabella Nilsson,238,1,950.76,4,1,5,415,Big Spenders,4
+Isabella Patel,828,1,177.12,1,1,3,113,Others,0
+Isabella Rossi,760,1,1168.55,2,1,5,215,Big Spenders,2
+Isabella Russo,203,1,159.47,4,1,3,413,Others,4
+Isabella Sato,61,1,557.88,5,1,5,515,Big Spenders,4
+Isabella Schmidt,441,1,24.72,3,1,1,311,Others,4
+Isabella Smith,107,1,34.14,5,1,1,511,Others,4
+Isabella Tanaka,340,1,14.69,4,1,1,411,Others,4
+Isabella Taylor,855,1,17.66,1,1,1,111,Others,0
+Isabella Thomas,7,1,396.63,5,1,4,514,Others,4
+Isabella Thompson,274,1,160.72,4,1,3,413,Others,4
+Isabella White,97,3,1121.62,5,4,5,545,Champions,1
+Isabella Yamamoto,638,1,18.2,2,1,1,211,Others,0
+Ivan Ahmed,541,1,156.11,3,1,3,313,Others,4
+Ivan Ali,381,1,155.08,3,1,3,313,Others,4
+Ivan Anderson,975,1,36.42,1,1,1,111,Others,0
+Ivan Costa,124,1,378.73,5,1,4,514,Others,4
+Ivan Davis,83,2,398.26,5,3,4,534,Loyal Customers,3
+Ivan Dubois,718,1,154.2,2,1,3,213,Others,0
+Ivan Jones,364,2,2647.41,3,3,5,335,Loyal Customers,2
+Ivan Laurent,157,1,130.52,5,1,3,513,Others,4
+Ivan Leroy,293,1,48.23,4,1,2,412,Others,4
+Ivan Li,724,2,1359.3600000000001,2,3,5,235,At Risk,2
+Ivan Martin,403,1,13.3,3,1,1,311,Others,4
+Ivan Martinez,509,1,478.14,3,1,5,315,Big Spenders,4
+Ivan Moreau,388,1,687.44,3,1,5,315,Big Spenders,4
+Ivan Müller,483,1,24.6,3,1,1,311,Others,4
+Ivan Nilsson,134,1,115.23,5,1,3,513,Others,4
+Ivan Park,387,1,13.38,3,1,1,311,Others,4
+Ivan Patel,201,2,168.16,4,3,3,433,Loyal Customers,3
+Ivan Pereira,861,1,488.64,1,1,5,115,Big Spenders,0
+Ivan Robinson,410,1,358.18,3,1,4,314,Others,4
+Ivan Romano,439,1,13.0,3,1,1,311,Others,4
+Ivan Santos,197,1,2069.76,4,1,5,415,Big Spenders,2
+Ivan Sato,59,1,506.33,5,1,5,515,Big Spenders,4
+Ivan Sharma,229,1,35.97,4,1,1,411,Others,4
+Ivan Smith,713,1,91.96,2,1,2,212,Others,0
+Ivan Thomas,478,1,136.8,3,1,3,313,Others,4
+Ivan Williams,454,1,540.31,3,1,5,315,Big Spenders,4
+Ivan Zhang,641,2,184.31,2,3,3,233,At Risk,3
+Jamal Ahmed,877,1,159.98,1,1,3,113,Others,0
+Jamal Brown,73,1,242.76,5,1,4,514,Others,4
+Jamal Chen,371,1,94.52,3,1,2,312,Others,4
+Jamal Clark,848,2,205.41,1,3,3,133,At Risk,3
+Jamal Ferrari,1002,1,21.5,1,1,1,111,Others,0
+Jamal Harris,903,1,68.34,1,1,2,112,Others,0
+Jamal Hassan,231,1,2327.47,4,1,5,415,Big Spenders,2
+Jamal Jones,712,2,85.99000000000001,2,3,2,232,At Risk,3
+Jamal Khan,612,1,73.88,2,1,2,212,Others,0
+Jamal Kim,357,1,26.62,3,1,1,311,Others,4
+Jamal Leroy,862,1,20.48,1,1,1,111,Others,0
+Jamal Martinez,1034,1,730.94,1,1,5,115,Big Spenders,0
+Jamal Nilsson,495,1,65.28,3,1,2,312,Others,4
+Jamal Park,42,1,47.71,5,1,2,512,Others,4
+Jamal Patel,728,1,32.62,2,1,1,211,Others,0
+Jamal Pereira,231,2,196.95999999999998,4,3,3,433,Loyal Customers,3
+Jamal Robinson,190,3,736.58,4,4,5,445,Champions,1
+Jamal Rossi,62,2,334.7,5,3,4,534,Loyal Customers,3
+Jamal Schmidt,973,2,589.46,1,3,5,135,At Risk,0
+Jamal Sharma,501,1,219.01,3,1,4,314,Others,4
+Jamal Singh,308,1,351.88,4,1,4,414,Others,4
+Jamal Taylor,164,2,291.54,5,3,4,534,Loyal Customers,3
+Jamal Wang,389,1,23.28,3,1,1,311,Others,4
+Jamal Williams,585,1,38.44,2,1,1,211,Others,0
+Jamal Zhang,1047,1,101.46,1,1,2,112,Others,0
+James Ahmed,320,2,505.49,4,3,5,435,Loyal Customers,3
+James Ali,399,1,6.25,3,1,1,311,Others,4
+James Anderson,1006,1,79.15,1,1,2,112,Others,0
+James Brown,587,1,26.97,2,1,1,211,Others,0
+James Chen,1030,1,143.71,1,1,3,113,Others,0
+James Clark,834,1,200.12,1,1,3,113,Others,0
+James Ferrari,467,2,2424.87,3,3,5,335,Loyal Customers,2
+James Harris,425,2,417.14,3,3,4,334,Loyal Customers,3
+James Johansson,360,2,483.89000000000004,3,3,5,335,Loyal Customers,3
+James Khan,30,1,34.32,5,1,1,511,Others,4
+James Kumar,712,1,135.09,2,1,3,213,Others,0
+James Li,731,1,407.25,2,1,4,214,Others,0
+James Miller,265,1,258.03,4,1,4,414,Others,4
+James Oliveira,406,1,31.2,3,1,1,311,Others,4
+James Patel,330,1,281.28,4,1,4,414,Others,4
+James Rossi,54,1,346.32,5,1,4,514,Others,4
+James Santos,92,1,159.96,5,1,3,513,Others,4
+James Schmidt,879,1,202.05,1,1,3,113,Others,0
+James Sharma,1003,1,27.5,1,1,1,111,Others,0
+James Suzuki,934,1,221.75,1,1,4,114,Others,0
+James Tanaka,919,1,473.15,1,1,5,115,Big Spenders,0
+James Taylor,894,1,15.61,1,1,1,111,Others,0
+James Wang,659,1,298.56,2,1,4,214,Others,0
+James White,585,1,1233.43,2,1,5,215,Big Spenders,2
+James Williams,77,2,1194.1,5,3,5,535,Loyal Customers,3
+Jennifer Ali,690,1,1300.1,2,1,5,215,Big Spenders,2
+Jennifer Anderson,505,1,35.72,3,1,1,311,Others,4
+Jennifer Brown,70,1,11.45,5,1,1,511,Others,4
+Jennifer Clark,23,2,739.0200000000001,5,3,5,535,Loyal Customers,3
+Jennifer Costa,961,1,486.27,1,1,5,115,Big Spenders,0
+Jennifer Dubois,79,1,32.7,5,1,1,511,Others,4
+Jennifer Ferrari,188,2,265.12,4,3,4,434,Loyal Customers,3
+Jennifer Garcia,869,2,320.63,1,3,4,134,At Risk,3
+Jennifer Harris,245,2,272.51,4,3,4,434,Loyal Customers,3
+Jennifer Khan,719,1,19.48,2,1,1,211,Others,0
+Jennifer Kim,784,1,160.41,2,1,3,213,Others,0
+Jennifer Leroy,264,1,198.4,4,1,3,413,Others,4
+Jennifer Martinez,690,1,41.84,2,1,1,211,Others,0
+Jennifer Moreau,1044,1,64.12,1,1,2,112,Others,0
+Jennifer Nilsson,940,1,27.58,1,1,1,111,Others,0
+Jennifer Oliveira,2,1,160.11,5,1,3,513,Others,4
+Jennifer Pereira,115,1,385.52,5,1,4,514,Others,4
+Jennifer Robinson,125,1,544.32,5,1,5,515,Big Spenders,4
+Jennifer Romano,402,2,484.2,3,3,5,335,Loyal Customers,3
+Jennifer Russo,1080,1,65.82,1,1,2,112,Others,0
+Jennifer Santos,758,1,210.57,2,1,3,213,Others,0
+Jennifer Tanaka,678,1,154.68,2,1,3,213,Others,0
+Jennifer Thomas,302,1,158.63,4,1,3,413,Others,4
+Jennifer Thompson,208,1,2.58,4,1,1,411,Others,4
+Jennifer White,158,1,132.41,5,1,3,513,Others,4
+Jennifer Yamamoto,460,1,123.94,3,1,3,313,Others,4
+Jennifer Zhang,386,1,29.27,3,1,1,311,Others,4
+Jessica Anderson,363,2,408.65000000000003,3,3,4,334,Loyal Customers,3
+Jessica Brown,242,1,30.04,4,1,1,411,Others,4
+Jessica Costa,638,1,811.51,2,1,5,215,Big Spenders,0
+Jessica Garcia,84,2,118.78,5,3,3,533,Loyal Customers,3
+Jessica Hassan,41,2,99.0,5,3,2,532,Loyal Customers,3
+Jessica Johnson,158,1,56.89,5,1,2,512,Others,4
+Jessica Kim,726,1,87.15,2,1,2,212,Others,0
+Jessica Martin,613,1,118.18,2,1,3,213,Others,0
+Jessica Moreau,321,2,694.97,4,3,5,435,Loyal Customers,3
+Jessica Müller,402,2,781.96,3,3,5,335,Loyal Customers,3
+Jessica Nilsson,382,1,91.37,3,1,2,312,Others,4
+Jessica Park,298,2,87.63000000000001,4,3,2,432,Loyal Customers,3
+Jessica Patel,644,1,461.36,2,1,4,214,Others,0
+Jessica Pereira,34,1,63.78,5,1,2,512,Others,4
+Jessica Russo,593,1,909.72,2,1,5,215,Big Spenders,0
+Jessica Sato,991,1,52.25,1,1,2,112,Others,0
+Jessica Schmidt,316,1,145.1,4,1,3,413,Others,4
+Jessica Suzuki,506,1,530.21,3,1,5,315,Big Spenders,4
+Jessica Tanaka,830,1,145.22,1,1,3,113,Others,0
+Jessica Taylor,444,1,139.66,3,1,3,313,Others,4
+Jessica Thomas,48,1,12.86,5,1,1,511,Others,4
+Jessica Wang,830,2,227.86,1,3,4,134,At Risk,3
+Jessica Weber,806,1,115.26,2,1,3,213,Others,0
+Jessica Williams,483,1,28.81,3,1,1,311,Others,4
+Jessica Yamamoto,600,1,81.57,2,1,2,212,Others,0
+John Brown,871,1,84.83,1,1,2,112,Others,0
+John Ferrari,536,2,397.95,3,3,4,334,Loyal Customers,3
+John Johansson,1095,1,313.38,1,1,4,114,Others,0
+John Laurent,593,2,640.3299999999999,2,3,5,235,At Risk,3
+John Martin,281,1,99.56,4,1,2,412,Others,4
+John Miller,737,1,65.99,2,1,2,212,Others,0
+John Patel,826,1,99.56,1,1,2,112,Others,0
+John Pereira,244,1,924.42,4,1,5,415,Big Spenders,4
+John Robinson,670,2,123.86,2,3,3,233,At Risk,3
+John Rodriguez,296,1,53.56,4,1,2,412,Others,4
+John Suzuki,170,2,237.86,4,3,4,434,Loyal Customers,3
+John Wang,449,1,39.26,3,1,1,311,Others,4
+John Zhang,691,1,205.44,2,1,3,213,Others,0
+Joseph Ali,410,1,14.19,3,1,1,311,Others,4
+Joseph Chen,30,2,754.8199999999999,5,3,5,535,Loyal Customers,3
+Joseph Clark,183,1,62.93,4,1,2,412,Others,4
+Joseph Fischer,28,1,82.38,5,1,2,512,Others,4
+Joseph Garcia,264,1,35.46,4,1,1,411,Others,4
+Joseph Johansson,576,1,465.3,2,1,4,214,Others,0
+Joseph Johnson,887,1,18.96,1,1,1,111,Others,0
+Joseph Leroy,820,1,44.26,1,1,1,111,Others,0
+Joseph Martin,38,1,20.92,5,1,1,511,Others,4
+Joseph Martinez,579,3,486.89,2,4,5,245,At Risk,1
+Joseph Romano,477,2,99.35,3,3,2,332,Loyal Customers,3
+Joseph Russo,568,1,223.29,2,1,4,214,Others,0
+Joseph Schmidt,238,1,53.98,4,1,2,412,Others,4
+Joseph Singh,549,1,22.69,3,1,1,311,Others,0
+Joseph Suzuki,766,1,41.11,2,1,1,211,Others,0
+Joseph Thompson,240,1,74.03,4,1,2,412,Others,4
+Joseph Wang,104,1,189.69,5,1,3,513,Others,4
+Joseph Weber,103,2,2287.2799999999997,5,3,5,535,Loyal Customers,2
+Joseph Zhang,45,1,81.36,5,1,2,512,Others,4
+Karen Ali,461,1,104.0,3,1,2,312,Others,4
+Karen Anderson,539,3,441.71999999999997,3,4,4,344,Loyal Customers,1
+Karen Ferrari,595,1,42.31,2,1,1,211,Others,0
+Karen Garcia,22,1,65.29,5,1,2,512,Others,4
+Karen Hassan,245,2,244.53,4,3,4,434,Loyal Customers,3
+Karen Jackson,1020,1,24.52,1,1,1,111,Others,0
+Karen Khan,773,1,30.1,2,1,1,211,Others,0
+Karen Martinez,1062,1,4.3,1,1,1,111,Others,0
+Karen Moreau,982,1,43.85,1,1,1,111,Others,0
+Karen Nilsson,621,1,398.95,2,1,4,214,Others,0
+Karen Patel,149,1,14.45,5,1,1,511,Others,4
+Karen Robinson,800,1,581.9,2,1,5,215,Big Spenders,0
+Karen Romano,50,2,213.0,5,3,3,533,Loyal Customers,3
+Karen Rossi,491,2,426.05,3,3,4,334,Loyal Customers,3
+Karen Russo,870,1,246.69,1,1,4,114,Others,0
+Karen Santos,344,1,1236.75,4,1,5,415,Big Spenders,2
+Karen Sato,619,2,2738.18,2,3,5,235,At Risk,2
+Karen Smith,568,2,625.3100000000001,2,3,5,235,At Risk,3
+Karen Suzuki,106,3,972.28,5,4,5,545,Champions,1
+Karen Tanaka,637,1,68.36,2,1,2,212,Others,0
+Karen Thomas,890,1,52.78,1,1,2,112,Others,0
+Karen Wang,719,2,474.35,2,3,5,235,At Risk,3
+Karen Yamamoto,193,1,41.55,4,1,1,411,Others,4
+Karen Zhang,872,1,29.63,1,1,1,111,Others,0
+Kenji Anderson,602,1,993.9,2,1,5,215,Big Spenders,0
+Kenji Davis,669,1,592.7,2,1,5,215,Big Spenders,0
+Kenji Dubois,698,1,595.6,2,1,5,215,Big Spenders,0
+Kenji Harris,9,1,235.66,5,1,4,514,Others,4
+Kenji Hassan,43,1,376.72,5,1,4,514,Others,4
+Kenji Johansson,300,1,49.72,4,1,2,412,Others,4
+Kenji Johnson,14,1,264.5,5,1,4,514,Others,4
+Kenji Jones,442,2,378.08,3,3,4,334,Loyal Customers,3
+Kenji Leroy,942,1,198.83,1,1,3,113,Others,0
+Kenji Martin,272,3,334.58,4,4,4,444,Champions,1
+Kenji Miller,108,1,92.61,5,1,2,512,Others,4
+Kenji Moreau,84,2,253.37,5,3,4,534,Loyal Customers,3
+Kenji Nilsson,1066,1,54.96,1,1,2,112,Others,0
+Kenji Robinson,945,1,1657.59,1,1,5,115,Big Spenders,2
+Kenji Romano,625,3,116.81,2,4,3,243,At Risk,1
+Kenji Rossi,1089,1,21.06,1,1,1,111,Others,0
+Kenji Santos,149,1,42.69,5,1,1,511,Others,4
+Kenji Schmidt,745,1,79.3,2,1,2,212,Others,0
+Kenji Sharma,617,1,205.58,2,1,3,213,Others,0
+Kenji Smith,321,1,64.5,4,1,2,412,Others,4
+Kenji Suzuki,868,1,18.91,1,1,1,111,Others,0
+Kenji Taylor,835,1,751.49,1,1,5,115,Big Spenders,0
+Kenji Wang,33,2,424.66999999999996,5,3,4,534,Loyal Customers,3
+Kenji White,710,1,123.9,2,1,3,213,Others,0
+Kenji Williams,138,1,301.48,5,1,4,514,Others,4
+Kenji Yamamoto,228,1,25.7,4,1,1,411,Others,4
+Kenji Zhang,1051,1,271.99,1,1,4,114,Others,0
+Layla Ahmed,364,1,113.35,3,1,3,313,Others,4
+Layla Anderson,798,1,193.72,2,1,3,213,Others,0
+Layla Chen,216,1,117.56,4,1,3,413,Others,4
+Layla Ferrari,243,1,109.08,4,1,2,412,Others,4
+Layla Fischer,833,1,260.91,1,1,4,114,Others,0
+Layla Garcia,425,2,512.4,3,3,5,335,Loyal Customers,3
+Layla Jackson,170,2,97.13999999999999,4,3,2,432,Loyal Customers,3
+Layla Johansson,286,2,594.21,4,3,5,435,Loyal Customers,3
+Layla Khan,1059,1,57.55,1,1,2,112,Others,0
+Layla Kumar,622,1,148.32,2,1,3,213,Others,0
+Layla Leroy,256,1,186.8,4,1,3,413,Others,4
+Layla Li,618,1,227.49,2,1,4,214,Others,0
+Layla Oliveira,815,1,2701.31,2,1,5,215,Big Spenders,2
+Layla Park,39,2,124.49000000000001,5,3,3,533,Loyal Customers,3
+Layla Patel,449,1,334.09,3,1,4,314,Others,4
+Layla Rodriguez,65,1,179.64,5,1,3,513,Others,4
+Layla Romano,454,1,76.32,3,1,2,312,Others,4
+Layla Santos,966,1,65.56,1,1,2,112,Others,0
+Layla Sharma,97,1,308.12,5,1,4,514,Others,4
+Layla Smith,72,1,606.67,5,1,5,515,Big Spenders,4
+Layla Thomas,604,1,95.85,2,1,2,212,Others,0
+Layla Williams,414,1,790.88,3,1,5,315,Big Spenders,4
+Layla Yamamoto,37,1,212.76,5,1,3,513,Others,4
+Layla Zhang,514,1,15.84,3,1,1,311,Others,4
+Li Davis,531,1,44.59,3,1,1,311,Others,4
+Li Harris,190,2,180.4,4,3,3,433,Loyal Customers,3
+Li Khan,578,1,461.9,2,1,4,214,Others,0
+Li Kim,20,1,55.53,5,1,2,512,Others,4
+Li Laurent,683,1,3007.62,2,1,5,215,Big Spenders,2
+Li Miller,406,2,1108.8400000000001,3,3,5,335,Loyal Customers,3
+Li Müller,440,1,44.84,3,1,1,311,Others,4
+Li Oliveira,545,1,35.45,3,1,1,311,Others,0
+Li Pereira,205,2,263.62,4,3,4,434,Loyal Customers,3
+Li Rossi,429,2,136.9,3,3,3,333,Loyal Customers,3
+Li Sharma,804,1,396.49,2,1,4,214,Others,0
+Li Smith,160,1,243.95,5,1,4,514,Others,4
+Li Suzuki,168,2,467.78,4,3,4,434,Loyal Customers,3
+Li Taylor,991,1,169.97,1,1,3,113,Others,0
+Li Wang,80,2,146.5,5,3,3,533,Loyal Customers,3
+Li White,987,1,194.11,1,1,3,113,Others,0
+Li Yamamoto,978,1,16.95,1,1,1,111,Others,0
+Liam Ali,862,1,1410.66,1,1,5,115,Big Spenders,2
+Liam Clark,251,2,2076.5299999999997,4,3,5,435,Loyal Customers,2
+Liam Costa,755,1,8.72,2,1,1,211,Others,0
+Liam Davis,357,2,1109.04,3,3,5,335,Loyal Customers,3
+Liam Johansson,879,1,44.79,1,1,1,111,Others,0
+Liam Jones,806,2,50.4,2,3,2,232,At Risk,3
+Liam Kim,564,1,101.1,2,1,2,212,Others,0
+Liam Laurent,838,1,597.19,1,1,5,115,Big Spenders,0
+Liam Martin,43,1,320.17,5,1,4,514,Others,4
+Liam Nilsson,477,1,70.4,3,1,2,312,Others,4
+Liam Patel,399,1,96.15,3,1,2,312,Others,4
+Liam Pereira,867,1,116.33,1,1,3,113,Others,0
+Liam Rodriguez,84,2,440.14000000000004,5,3,4,534,Loyal Customers,3
+Liam Romano,738,1,58.76,2,1,2,212,Others,0
+Liam Rossi,754,1,25.4,2,1,1,211,Others,0
+Liam Russo,374,1,1189.16,3,1,5,315,Big Spenders,2
+Liam Schmidt,449,1,55.6,3,1,2,312,Others,4
+Liam Sharma,51,1,28.73,5,1,1,511,Others,4
+Liam Smith,74,1,238.4,5,1,4,514,Others,4
+Liam Tanaka,708,1,186.41,2,1,3,213,Others,0
+Liam Taylor,366,1,80.89,3,1,2,312,Others,4
+Liam Wang,887,1,84.63,1,1,2,112,Others,0
+Liam White,228,1,42.82,4,1,1,411,Others,4
+Liam Zhang,195,1,21.34,4,1,1,411,Others,4
+Linda Brown,877,1,246.19,1,1,4,114,Others,0
+Linda Fischer,479,1,121.36,3,1,3,313,Others,4
+Linda Harris,388,1,220.36,3,1,4,314,Others,4
+Linda Hassan,161,1,251.68,5,1,4,514,Others,4
+Linda Johnson,210,1,254.07,4,1,4,414,Others,4
+Linda Khan,92,1,207.42,5,1,3,513,Others,4
+Linda Kumar,767,1,435.36,2,1,4,214,Others,0
+Linda Laurent,788,1,15.15,2,1,1,211,Others,0
+Linda Martin,750,1,127.12,2,1,3,213,Others,0
+Linda Müller,722,1,24.74,2,1,1,211,Others,0
+Linda Nilsson,1,1,523.65,5,1,5,515,Big Spenders,4
+Linda Patel,523,1,335.32,3,1,4,314,Others,4
+Linda Rodriguez,443,1,47.97,3,1,2,312,Others,4
+Linda Russo,801,2,405.14,2,3,4,234,At Risk,3
+Linda Santos,474,1,148.65,3,1,3,313,Others,4
+Linda Sato,616,1,67.14,2,1,2,212,Others,0
+Linda Smith,397,2,786.6899999999999,3,3,5,335,Loyal Customers,3
+Linda Suzuki,562,1,291.84,2,1,4,214,Others,0
+Linda Thompson,420,1,104.2,3,1,2,312,Others,4
+Linda Wang,215,1,90.48,4,1,2,412,Others,4
+Linda Weber,448,1,2762.4,3,1,5,315,Big Spenders,2
+Linda Zhang,67,1,114.6,5,1,3,513,Others,4
+Lucas Anderson,1032,1,79.84,1,1,2,112,Others,0
+Lucas Brown,232,2,236.81,4,3,4,434,Loyal Customers,3
+Lucas Chen,913,2,1789.77,1,3,5,135,At Risk,2
+Lucas Clark,29,1,39.07,5,1,1,511,Others,4
+Lucas Costa,249,1,62.17,4,1,2,412,Others,4
+Lucas Hassan,88,1,1267.83,5,1,5,515,Big Spenders,2
+Lucas Jones,890,1,16.91,1,1,1,111,Others,0
+Lucas Khan,959,1,590.48,1,1,5,115,Big Spenders,0
+Lucas Kim,214,2,1513.4299999999998,4,3,5,435,Loyal Customers,2
+Lucas Laurent,501,1,254.28,3,1,4,314,Others,4
+Lucas Leroy,831,1,9.94,1,1,1,111,Others,0
+Lucas Li,757,1,649.62,2,1,5,215,Big Spenders,0
+Lucas Moreau,193,2,692.5400000000001,4,3,5,435,Loyal Customers,3
+Lucas Müller,406,1,27.06,3,1,1,311,Others,4
+Lucas Nilsson,190,2,2734.69,4,3,5,435,Loyal Customers,2
+Lucas Oliveira,828,1,146.0,1,1,3,113,Others,0
+Lucas Park,439,1,179.65,3,1,3,313,Others,4
+Lucas Rodriguez,687,1,154.2,2,1,3,213,Others,0
+Lucas Romano,122,1,193.3,5,1,3,513,Others,4
+Lucas Russo,607,2,380.79999999999995,2,3,4,234,At Risk,3
+Lucas Sato,25,2,761.31,5,3,5,535,Loyal Customers,3
+Lucas Schmidt,1049,1,202.61,1,1,3,113,Others,0
+Lucas Sharma,1061,1,1178.95,1,1,5,115,Big Spenders,0
+Lucas Suzuki,802,2,72.80000000000001,2,3,2,232,At Risk,3
+Lucas Tanaka,277,1,412.13,4,1,4,414,Others,4
+Lucas Thomas,836,1,50.51,1,1,2,112,Others,0
+Lucas White,910,1,6.29,1,1,1,111,Others,0
+Lucas Williams,584,1,106.47,2,1,2,212,Others,0
+Lucas Yamamoto,306,1,87.28,4,1,2,412,Others,4
+Marco Davis,330,1,105.83,4,1,2,412,Others,4
+Marco Ferrari,177,1,59.17,4,1,2,412,Others,4
+Marco Harris,915,1,154.06,1,1,3,113,Others,0
+Marco Hassan,689,1,52.11,2,1,2,212,Others,0
+Marco Kim,347,1,9.18,4,1,1,411,Others,4
+Marco Martin,940,1,189.73,1,1,3,113,Others,0
+Marco Moreau,1084,1,109.03,1,1,2,112,Others,0
+Marco Nilsson,827,1,126.55,1,1,3,113,Others,0
+Marco Rodriguez,430,1,45.45,3,1,2,312,Others,4
+Marco Santos,587,1,2620.28,2,1,5,215,Big Spenders,2
+Marco Sato,52,2,336.78999999999996,5,3,4,534,Loyal Customers,3
+Marco Sharma,556,2,1814.97,3,3,5,335,Loyal Customers,2
+Marco Tanaka,112,1,41.74,5,1,1,511,Others,4
+Marco Taylor,17,2,1195.1100000000001,5,3,5,535,Loyal Customers,3
+Marco Weber,632,1,878.42,2,1,5,215,Big Spenders,0
+Maria Ahmed,94,1,150.7,5,1,3,513,Others,4
+Maria Anderson,603,1,158.64,2,1,3,213,Others,0
+Maria Costa,478,3,326.76,3,4,4,344,Loyal Customers,1
+Maria Ferrari,680,1,221.84,2,1,4,214,Others,0
+Maria Hassan,552,1,367.5,3,1,4,314,Others,0
+Maria Johnson,441,1,327.46,3,1,4,314,Others,4
+Maria Khan,719,1,151.34,2,1,3,213,Others,0
+Maria Laurent,1058,1,8.67,1,1,1,111,Others,0
+Maria Leroy,3,1,388.58,5,1,4,514,Others,4
+Maria Martin,26,1,71.23,5,1,2,512,Others,4
+Maria Martinez,997,1,120.23,1,1,3,113,Others,0
+Maria Miller,745,1,45.26,2,1,2,212,Others,0
+Maria Moreau,330,1,201.15,4,1,3,413,Others,4
+Maria Müller,298,1,11.23,4,1,1,411,Others,4
+Maria Rodriguez,154,2,376.6,5,3,4,534,Loyal Customers,3
+Maria Rossi,548,1,123.84,3,1,3,313,Others,0
+Maria Schmidt,997,1,152.16,1,1,3,113,Others,0
+Maria Sharma,1062,1,71.14,1,1,2,112,Others,0
+Maria Suzuki,1,2,154.95,5,3,3,533,Loyal Customers,3
+Maria Tanaka,813,2,195.09,2,3,3,233,At Risk,3
+Maria Thomas,467,1,126.2,3,1,3,313,Others,4
+Maria Weber,81,2,322.21999999999997,5,3,4,534,Loyal Customers,3
+Maria Yamamoto,215,3,557.74,4,4,5,445,Champions,1
+Maria Zhang,688,1,74.68,2,1,2,212,Others,0
+Mary Anderson,90,2,78.26,5,3,2,532,Loyal Customers,3
+Mary Chen,279,2,407.72,4,3,4,434,Loyal Customers,3
+Mary Clark,372,2,108.73,3,3,2,332,Loyal Customers,3
+Mary Davis,1077,1,485.0,1,1,5,115,Big Spenders,0
+Mary Ferrari,1069,1,51.25,1,1,2,112,Others,0
+Mary Fischer,54,2,185.63,5,3,3,533,Loyal Customers,3
+Mary Garcia,593,1,92.8,2,1,2,212,Others,0
+Mary Hassan,866,1,346.52,1,1,4,114,Others,0
+Mary Jackson,26,1,8.96,5,1,1,511,Others,4
+Mary Johansson,922,1,344.98,1,1,4,114,Others,0
+Mary Khan,143,3,256.84000000000003,5,4,4,544,Champions,1
+Mary Laurent,179,2,81.06,4,3,2,432,Loyal Customers,3
+Mary Martin,854,1,280.22,1,1,4,114,Others,0
+Mary Martinez,75,1,80.36,5,1,2,512,Others,4
+Mary Miller,315,2,72.53999999999999,4,3,2,432,Loyal Customers,3
+Mary Oliveira,511,1,115.85,3,1,3,313,Others,4
+Mary Patel,333,1,65.04,4,1,2,412,Others,4
+Mary Rodriguez,529,1,21.38,3,1,1,311,Others,4
+Mary Rossi,56,1,82.24,5,1,2,512,Others,4
+Mary Russo,701,1,15.66,2,1,1,211,Others,0
+Mary Smith,826,2,827.77,1,3,5,135,At Risk,3
+Mary Weber,259,3,151.8,4,4,3,443,Loyal Customers,1
+Mary White,428,1,601.04,3,1,5,315,Big Spenders,4
+Mary Yamamoto,31,1,1932.8,5,1,5,515,Big Spenders,2
+Mia Ali,466,2,121.33000000000001,3,3,3,333,Loyal Customers,3
+Mia Anderson,290,1,371.17,4,1,4,414,Others,4
+Mia Brown,209,1,262.0,4,1,4,414,Others,4
+Mia Chen,464,1,142.41,3,1,3,313,Others,4
+Mia Clark,715,2,105.52,2,3,2,232,At Risk,3
+Mia Costa,452,1,512.33,3,1,5,315,Big Spenders,4
+Mia Davis,855,1,31.21,1,1,1,111,Others,0
+Mia Ferrari,1014,1,20.74,1,1,1,111,Others,0
+Mia Harris,156,3,293.68,5,4,4,544,Champions,1
+Mia Johansson,243,1,791.59,4,1,5,415,Big Spenders,4
+Mia Johnson,154,1,26.43,5,1,1,511,Others,4
+Mia Jones,449,2,384.05,3,3,4,334,Loyal Customers,3
+Mia Laurent,420,1,77.65,3,1,2,312,Others,4
+Mia Li,386,1,217.06,3,1,4,314,Others,4
+Mia Martin,621,2,55.87,2,3,2,232,At Risk,3
+Mia Müller,1044,1,122.43,1,1,3,113,Others,0
+Mia Romano,527,1,583.17,3,1,5,315,Big Spenders,4
+Mia Santos,162,3,301.37,5,4,4,544,Champions,1
+Mia Sharma,595,2,128.51999999999998,2,3,3,233,At Risk,3
+Mia Smith,637,2,199.67000000000002,2,3,3,233,At Risk,3
+Mia Tanaka,21,1,332.84,5,1,4,514,Others,4
+Mia Wang,159,1,222.04,5,1,4,514,Others,4
+Mia Weber,332,2,266.43,4,3,4,434,Loyal Customers,3
+Mia White,535,1,345.35,3,1,4,314,Others,4
+Michael Ahmed,166,1,392.02,5,1,4,514,Others,4
+Michael Ali,852,1,294.15,1,1,4,114,Others,0
+Michael Davis,340,2,415.10999999999996,4,3,4,434,Loyal Customers,3
+Michael Ferrari,447,4,159.15,3,5,3,353,Loyal Customers,1
+Michael Garcia,667,1,152.19,2,1,3,213,Others,0
+Michael Harris,1068,1,54.25,1,1,2,112,Others,0
+Michael Hassan,1039,1,64.18,1,1,2,112,Others,0
+Michael Khan,858,2,578.49,1,3,5,135,At Risk,3
+Michael Kim,623,1,58.17,2,1,2,212,Others,0
+Michael Leroy,300,1,76.19,4,1,2,412,Others,4
+Michael Li,837,1,449.07,1,1,4,114,Others,0
+Michael Martin,920,1,17.95,1,1,1,111,Others,0
+Michael Miller,226,1,45.49,4,1,2,412,Others,4
+Michael Nilsson,346,1,171.83,4,1,3,413,Others,4
+Michael Oliveira,152,1,8.78,5,1,1,511,Others,4
+Michael Park,92,1,66.93,5,1,2,512,Others,4
+Michael Rodriguez,880,1,185.96,1,1,3,113,Others,0
+Michael Sato,804,1,66.02,2,1,2,212,Others,0
+Michael Schmidt,541,1,15.86,3,1,1,311,Others,4
+Michael Sharma,632,1,47.96,2,1,2,212,Others,0
+Michael Smith,81,1,109.38,5,1,2,512,Others,4
+Michael Tanaka,249,2,315.68,4,3,4,434,Loyal Customers,3
+Michael Taylor,630,1,151.42,2,1,3,213,Others,0
+Michael Yamamoto,208,4,624.46,4,5,5,455,Champions,1
+Michael Zhang,1055,1,13.39,1,1,1,111,Others,0
+Nadia Ahmed,117,1,22.62,5,1,1,511,Others,4
+Nadia Anderson,557,1,20.68,3,1,1,311,Others,0
+Nadia Brown,960,1,25.6,1,1,1,111,Others,0
+Nadia Costa,606,2,464.42,2,3,4,234,At Risk,3
+Nadia Davis,554,1,47.7,3,1,2,312,Others,0
+Nadia Dubois,411,1,43.01,3,1,1,311,Others,4
+Nadia Harris,394,2,615.34,3,3,5,335,Loyal Customers,3
+Nadia Jackson,910,1,35.5,1,1,1,111,Others,0
+Nadia Johansson,659,1,430.78,2,1,4,214,Others,0
+Nadia Laurent,641,1,521.8,2,1,5,215,Big Spenders,0
+Nadia Leroy,159,1,741.08,5,1,5,515,Big Spenders,4
+Nadia Martin,212,3,490.55,4,4,5,445,Champions,1
+Nadia Martinez,447,1,14.85,3,1,1,311,Others,4
+Nadia Nilsson,16,1,827.42,5,1,5,515,Big Spenders,4
+Nadia Oliveira,361,1,150.65,3,1,3,313,Others,4
+Nadia Pereira,211,2,98.9,4,3,2,432,Loyal Customers,3
+Nadia Robinson,370,1,343.63,3,1,4,314,Others,4
+Nadia Rodriguez,237,1,101.79,4,1,2,412,Others,4
+Nadia Romano,653,1,7.66,2,1,1,211,Others,0
+Nadia Rossi,758,1,135.0,2,1,3,213,Others,0
+Nadia Santos,386,2,185.57999999999998,3,3,3,333,Loyal Customers,3
+Nadia Tanaka,801,2,1176.52,2,3,5,235,At Risk,2
+Nadia Taylor,452,1,16.82,3,1,1,311,Others,4
+Nadia Thomas,190,1,96.82,4,1,2,412,Others,4
+Nadia Wang,257,3,2958.9700000000003,4,4,5,445,Champions,2
+Nadia Weber,1006,1,68.44,1,1,2,112,Others,0
+Nadia Zhang,557,2,519.76,3,3,5,335,Loyal Customers,3
+Noah Ali,737,1,243.22,2,1,4,214,Others,0
+Noah Chen,205,2,297.26,4,3,4,434,Loyal Customers,3
+Noah Clark,667,1,478.25,2,1,5,215,Big Spenders,0
+Noah Dubois,483,1,143.71,3,1,3,313,Others,4
+Noah Ferrari,418,1,205.27,3,1,3,313,Others,4
+Noah Fischer,99,1,15.04,5,1,1,511,Others,4
+Noah Hassan,513,1,13.5,3,1,1,311,Others,4
+Noah Johansson,821,1,758.29,1,1,5,115,Big Spenders,0
+Noah Jones,16,2,292.3,5,3,4,534,Loyal Customers,3
+Noah Khan,935,1,374.13,1,1,4,114,Others,0
+Noah Leroy,710,1,183.4,2,1,3,213,Others,0
+Noah Martinez,636,1,100.68,2,1,2,212,Others,0
+Noah Moreau,258,2,2141.76,4,3,5,435,Loyal Customers,2
+Noah Müller,655,1,219.07,2,1,4,214,Others,0
+Noah Nilsson,225,1,253.14,4,1,4,414,Others,4
+Noah Oliveira,884,1,520.15,1,1,5,115,Big Spenders,0
+Noah Rodriguez,145,1,279.54,5,1,4,514,Others,4
+Noah Russo,166,2,732.96,5,3,5,535,Loyal Customers,3
+Noah Santos,905,1,10.06,1,1,1,111,Others,0
+Noah Smith,884,1,732.06,1,1,5,115,Big Spenders,0
+Noah Suzuki,327,1,145.48,4,1,3,413,Others,4
+Noah Tanaka,187,1,502.91,4,1,5,415,Big Spenders,4
+Noah Taylor,849,1,92.48,1,1,2,112,Others,0
+Noah Thomas,42,1,12.78,5,1,1,511,Others,4
+Olga Ahmed,725,1,60.89,2,1,2,212,Others,0
+Olga Ali,265,1,13.24,4,1,1,411,Others,4
+Olga Anderson,631,1,169.04,2,1,3,213,Others,0
+Olga Davis,17,3,360.48,5,4,4,544,Champions,1
+Olga Garcia,88,1,572.74,5,1,5,515,Big Spenders,4
+Olga Hassan,998,1,211.75,1,1,3,113,Others,0
+Olga Johansson,192,1,625.88,4,1,5,415,Big Spenders,4
+Olga Kim,231,2,2095.6499999999996,4,3,5,435,Loyal Customers,2
+Olga Leroy,129,3,553.25,5,4,5,545,Champions,1
+Olga Li,499,1,15.61,3,1,1,311,Others,4
+Olga Miller,34,1,18.75,5,1,1,511,Others,4
+Olga Müller,814,1,802.07,2,1,5,215,Big Spenders,0
+Olga Nilsson,23,2,850.96,5,3,5,535,Loyal Customers,3
+Olga Patel,917,1,19.58,1,1,1,111,Others,0
+Olga Pereira,698,2,114.12,2,3,3,233,At Risk,3
+Olga Robinson,26,3,346.92,5,4,4,544,Champions,1
+Olga Romano,571,1,182.0,2,1,3,213,Others,0
+Olga Russo,265,2,952.73,4,3,5,435,Loyal Customers,3
+Olga Schmidt,901,1,1637.23,1,1,5,115,Big Spenders,2
+Olga Suzuki,538,2,739.4100000000001,3,3,5,335,Loyal Customers,3
+Olga Taylor,306,2,449.59000000000003,4,3,4,434,Loyal Customers,3
+Olga Thompson,597,2,126.72999999999999,2,3,3,233,At Risk,3
+Olga Wang,272,1,69.84,4,1,2,412,Others,4
+Olga Weber,107,1,95.06,5,1,2,512,Others,4
+Olga Yamamoto,138,2,602.73,5,3,5,535,Loyal Customers,3
+Olga Zhang,1005,1,40.72,1,1,1,111,Others,0
+Olivia Ali,98,1,40.39,5,1,1,511,Others,4
+Olivia Anderson,79,3,205.2,5,4,3,543,Loyal Customers,1
+Olivia Clark,226,1,46.37,4,1,2,412,Others,4
+Olivia Davis,584,1,47.56,2,1,2,212,Others,0
+Olivia Ferrari,828,1,418.55,1,1,4,114,Others,0
+Olivia Garcia,482,1,48.32,3,1,2,312,Others,4
+Olivia Johnson,458,1,148.51,3,1,3,313,Others,4
+Olivia Jones,460,1,270.47,3,1,4,314,Others,4
+Olivia Kim,280,1,232.02,4,1,4,414,Others,4
+Olivia Kumar,962,1,131.73,1,1,3,113,Others,0
+Olivia Laurent,756,1,9.23,2,1,1,211,Others,0
+Olivia Leroy,54,1,157.57,5,1,3,513,Others,4
+Olivia Miller,719,1,247.06,2,1,4,214,Others,0
+Olivia Moreau,884,1,616.26,1,1,5,115,Big Spenders,0
+Olivia Nilsson,432,2,429.3,3,3,4,334,Loyal Customers,3
+Olivia Patel,537,2,501.29999999999995,3,3,5,335,Loyal Customers,3
+Olivia Pereira,565,1,39.61,2,1,1,211,Others,0
+Olivia Robinson,634,1,189.92,2,1,3,213,Others,0
+Olivia Rossi,881,1,79.61,1,1,2,112,Others,0
+Olivia Sato,664,1,167.02,2,1,3,213,Others,0
+Olivia Schmidt,179,1,9.44,4,1,1,411,Others,4
+Olivia Sharma,449,2,421.05,3,3,4,334,Loyal Customers,3
+Olivia Wang,589,1,35.11,2,1,1,211,Others,0
+Olivia White,287,1,138.68,4,1,3,413,Others,4
+Olivia Williams,607,1,366.51,2,1,4,214,Others,0
+Olivia Zhang,301,2,85.31,4,3,2,432,Loyal Customers,3
+Omar Ali,32,1,60.11,5,1,2,512,Others,4
+Omar Costa,475,3,518.5,3,4,5,345,Loyal Customers,1
+Omar Dubois,455,2,117.78,3,3,3,333,Loyal Customers,3
+Omar Fischer,618,1,151.73,2,1,3,213,Others,0
+Omar Garcia,938,2,38.16,1,3,1,131,At Risk,0
+Omar Hassan,856,1,229.28,1,1,4,114,Others,0
+Omar Jackson,447,1,133.88,3,1,3,313,Others,4
+Omar Leroy,1013,1,105.78,1,1,2,112,Others,0
+Omar Li,822,1,143.33,1,1,3,113,Others,0
+Omar Müller,897,1,1205.55,1,1,5,115,Big Spenders,2
+Omar Nilsson,47,2,2138.87,5,3,5,535,Loyal Customers,2
+Omar Park,159,3,178.86,5,4,3,543,Loyal Customers,1
+Omar Patel,242,1,255.07,4,1,4,414,Others,4
+Omar Rodriguez,547,1,30.08,3,1,1,311,Others,0
+Omar Russo,159,3,75.37,5,4,2,542,Loyal Customers,1
+Omar Schmidt,274,1,1780.56,4,1,5,415,Big Spenders,2
+Omar Singh,860,1,22.84,1,1,1,111,Others,0
+Omar Thomas,269,2,161.42000000000002,4,3,3,433,Loyal Customers,3
+Omar Thompson,455,1,1093.11,3,1,5,315,Big Spenders,2
+Omar Weber,481,1,31.92,3,1,1,311,Others,4
+Omar Williams,548,3,1446.12,3,4,5,345,Loyal Customers,1
+Omar Yamamoto,325,2,347.74,4,3,4,434,Loyal Customers,3
+Oscar Ali,236,1,100.12,4,1,2,412,Others,4
+Oscar Anderson,399,2,141.77,3,3,3,333,Loyal Customers,3
+Oscar Chen,167,1,751.33,5,1,5,515,Big Spenders,4
+Oscar Costa,768,1,16.43,2,1,1,211,Others,0
+Oscar Davis,26,1,96.6,5,1,2,512,Others,4
+Oscar Johansson,490,1,52.05,3,1,2,312,Others,4
+Oscar Johnson,906,1,121.18,1,1,3,113,Others,0
+Oscar Jones,1039,1,47.25,1,1,2,112,Others,0
+Oscar Khan,704,1,75.28,2,1,2,212,Others,0
+Oscar Kim,604,2,113.59,2,3,3,233,At Risk,3
+Oscar Martin,26,2,142.57,5,3,3,533,Loyal Customers,3
+Oscar Martinez,318,3,967.27,4,4,5,445,Champions,1
+Oscar Miller,230,2,689.21,4,3,5,435,Loyal Customers,3
+Oscar Müller,150,1,166.0,5,1,3,513,Others,4
+Oscar Nilsson,362,1,603.39,3,1,5,315,Big Spenders,4
+Oscar Pereira,705,1,36.74,2,1,1,211,Others,0
+Oscar Santos,945,1,322.01,1,1,4,114,Others,0
+Oscar Schmidt,361,2,91.92,3,3,2,332,Loyal Customers,3
+Oscar Taylor,1009,1,104.51,1,1,2,112,Others,0
+Oscar Thomas,781,2,71.13,2,3,2,232,At Risk,3
+Oscar Thompson,280,3,281.66,4,4,4,444,Champions,1
+Oscar Wang,680,1,65.35,2,1,2,212,Others,0
+Oscar White,871,1,70.97,1,1,2,112,Others,0
+Oscar Williams,473,1,37.65,3,1,1,311,Others,4
+Oscar Zhang,405,1,417.87,3,1,4,314,Others,4
+Patricia Chen,945,1,112.42,1,1,3,113,Others,0
+Patricia Clark,674,1,22.66,2,1,1,211,Others,0
+Patricia Costa,374,1,138.6,3,1,3,313,Others,4
+Patricia Dubois,962,1,91.16,1,1,2,112,Others,0
+Patricia Ferrari,342,1,36.6,4,1,1,411,Others,4
+Patricia Garcia,167,1,43.53,4,1,1,411,Others,4
+Patricia Jackson,188,2,271.78,4,3,4,434,Loyal Customers,3
+Patricia Khan,688,1,12.56,2,1,1,211,Others,0
+Patricia Kim,220,2,296.90000000000003,4,3,4,434,Loyal Customers,3
+Patricia Leroy,237,1,155.47,4,1,3,413,Others,4
+Patricia Martinez,817,1,30.78,1,1,1,111,Others,0
+Patricia Müller,954,2,298.36,1,3,4,134,At Risk,0
+Patricia Park,320,1,29.16,4,1,1,411,Others,4
+Patricia Pereira,107,2,1451.69,5,3,5,535,Loyal Customers,2
+Patricia Rossi,644,1,36.21,2,1,1,211,Others,0
+Patricia Santos,444,1,55.24,3,1,2,312,Others,4
+Patricia Wang,285,1,149.72,4,1,3,413,Others,4
+Patricia Weber,107,2,52.15,5,3,2,532,Loyal Customers,3
+Patricia Zhang,217,1,459.92,4,1,4,414,Others,4
+Pierre Ahmed,367,1,126.94,3,1,3,313,Others,4
+Pierre Anderson,121,1,555.39,5,1,5,515,Big Spenders,4
+Pierre Costa,120,1,53.11,5,1,2,512,Others,4
+Pierre Fischer,68,4,1234.94,5,5,5,555,Champions,1
+Pierre Garcia,255,1,15.62,4,1,1,411,Others,4
+Pierre Hassan,409,1,138.81,3,1,3,313,Others,4
+Pierre Jackson,562,1,456.08,2,1,4,214,Others,0
+Pierre Jones,462,1,24.89,3,1,1,311,Others,4
+Pierre Leroy,291,2,735.62,4,3,5,435,Loyal Customers,3
+Pierre Patel,482,1,184.73,3,1,3,313,Others,4
+Pierre Pereira,252,1,138.49,4,1,3,413,Others,4
+Pierre Robinson,11,1,51.1,5,1,2,512,Others,4
+Pierre Rodriguez,535,1,270.49,3,1,4,314,Others,4
+Pierre Romano,860,1,665.42,1,1,5,115,Big Spenders,0
+Pierre Smith,472,1,12.16,3,1,1,311,Others,4
+Pierre Suzuki,30,1,22.39,5,1,1,511,Others,4
+Pierre Wang,72,2,327.82,5,3,4,534,Loyal Customers,3
+Pierre Weber,66,3,470.54999999999995,5,4,4,544,Champions,1
+Pierre Yamamoto,1015,1,181.74,1,1,3,113,Others,0
+Priya Ali,900,1,108.6,1,1,2,112,Others,0
+Priya Brown,222,2,216.8,4,3,4,434,Loyal Customers,3
+Priya Chen,972,1,21.87,1,1,1,111,Others,0
+Priya Costa,56,2,612.54,5,3,5,535,Loyal Customers,3
+Priya Ferrari,352,2,1167.53,3,3,5,335,Loyal Customers,3
+Priya Garcia,825,1,189.3,1,1,3,113,Others,0
+Priya Harris,74,1,172.08,5,1,3,513,Others,4
+Priya Jackson,854,2,3836.46,1,3,5,135,At Risk,2
+Priya Johansson,735,1,172.7,2,1,3,213,Others,0
+Priya Jones,539,2,129.34,3,3,3,333,Loyal Customers,3
+Priya Kumar,596,1,199.44,2,1,3,213,Others,0
+Priya Laurent,694,1,342.15,2,1,4,214,Others,0
+Priya Leroy,602,2,43.07,2,3,1,231,At Risk,3
+Priya Li,736,1,44.15,2,1,1,211,Others,0
+Priya Martin,739,2,100.24,2,3,2,232,At Risk,3
+Priya Martinez,907,2,161.57,1,3,3,133,At Risk,0
+Priya Nilsson,668,2,37.07,2,3,1,231,At Risk,3
+Priya Oliveira,542,1,2901.11,3,1,5,315,Big Spenders,2
+Priya Park,998,1,101.8,1,1,2,112,Others,0
+Priya Patel,265,1,174.05,4,1,3,413,Others,4
+Priya Robinson,550,1,47.55,3,1,2,312,Others,0
+Priya Rodriguez,666,1,710.18,2,1,5,215,Big Spenders,0
+Priya Romano,267,1,116.2,4,1,3,413,Others,4
+Priya Sato,427,1,18.61,3,1,1,311,Others,4
+Priya Schmidt,513,2,203.6,3,3,3,333,Loyal Customers,3
+Priya Sharma,255,1,938.81,4,1,5,415,Big Spenders,4
+Priya Singh,330,1,133.95,4,1,3,413,Others,4
+Priya Smith,405,2,1588.92,3,3,5,335,Loyal Customers,2
+Priya Thomas,5,3,94.61,5,4,2,542,Loyal Customers,1
+Priya Wang,1047,1,41.84,1,1,1,111,Others,0
+Priya Weber,523,2,162.66,3,3,3,333,Loyal Customers,3
+Priya Williams,613,1,103.57,2,1,2,212,Others,0
+Priya Zhang,1003,1,27.88,1,1,1,111,Others,0
+Raj Anderson,778,1,18.14,2,1,1,211,Others,0
+Raj Chen,927,1,20.62,1,1,1,111,Others,0
+Raj Costa,1074,1,7.26,1,1,1,111,Others,0
+Raj Garcia,337,1,356.83,4,1,4,414,Others,4
+Raj Harris,268,2,993.37,4,3,5,435,Loyal Customers,3
+Raj Johnson,401,1,518.07,3,1,5,315,Big Spenders,4
+Raj Khan,756,1,9.12,2,1,1,211,Others,0
+Raj Li,635,1,43.56,2,1,1,211,Others,0
+Raj Martinez,310,2,1030.05,4,3,5,435,Loyal Customers,3
+Raj Oliveira,819,1,779.58,1,1,5,115,Big Spenders,0
+Raj Patel,49,2,44.120000000000005,5,3,1,531,Loyal Customers,3
+Raj Pereira,246,1,123.1,4,1,3,413,Others,4
+Raj Rodriguez,600,1,76.11,2,1,2,212,Others,0
+Raj Rossi,34,2,262.03,5,3,4,534,Loyal Customers,3
+Raj Santos,505,1,1111.23,3,1,5,315,Big Spenders,2
+Raj Sato,161,2,115.48,5,3,3,533,Loyal Customers,3
+Raj Schmidt,447,1,53.34,3,1,2,312,Others,4
+Raj Singh,737,1,17.86,2,1,1,211,Others,0
+Raj Thomas,974,1,215.52,1,1,4,114,Others,0
+Raj Thompson,109,2,183.79,5,3,3,533,Loyal Customers,3
+Raj Weber,547,1,42.3,3,1,1,311,Others,0
+Raj White,33,1,25.08,5,1,1,511,Others,4
+Raj Yamamoto,314,1,167.77,4,1,3,413,Others,4
+Richard Ali,90,3,94.72,5,4,2,542,Loyal Customers,1
+Richard Brown,587,1,223.56,2,1,4,214,Others,0
+Richard Costa,490,1,708.42,3,1,5,315,Big Spenders,4
+Richard Dubois,314,1,68.31,4,1,2,412,Others,4
+Richard Garcia,631,1,25.2,2,1,1,211,Others,0
+Richard Harris,1003,1,130.71,1,1,3,113,Others,0
+Richard Jackson,360,2,126.09,3,3,3,333,Loyal Customers,3
+Richard Johnson,584,1,63.84,2,1,2,212,Others,0
+Richard Kumar,633,1,313.19,2,1,4,214,Others,0
+Richard Leroy,210,1,396.42,4,1,4,414,Others,4
+Richard Li,942,1,8.57,1,1,1,111,Others,0
+Richard Martinez,25,1,9.89,5,1,1,511,Others,4
+Richard Moreau,816,1,75.07,2,1,2,212,Others,0
+Richard Müller,1002,1,505.36,1,1,5,115,Big Spenders,0
+Richard Park,373,1,42.42,3,1,1,311,Others,4
+Richard Patel,503,1,58.34,3,1,2,312,Others,4
+Richard Rodriguez,711,1,178.7,2,1,3,213,Others,0
+Richard Romano,24,2,464.38,5,3,4,534,Loyal Customers,3
+Richard Rossi,211,2,628.5600000000001,4,3,5,435,Loyal Customers,3
+Richard Santos,445,1,240.21,3,1,4,314,Others,4
+Richard Sharma,166,1,40.3,5,1,1,511,Others,4
+Richard Tanaka,478,2,990.69,3,3,5,335,Loyal Customers,3
+Richard Weber,262,1,131.94,4,1,3,413,Others,4
+Richard Williams,238,1,81.41,4,1,2,412,Others,4
+Richard Yamamoto,262,2,530.26,4,3,5,435,Loyal Customers,3
+Richard Zhang,289,1,242.53,4,1,4,414,Others,4
+Robert Chen,323,2,604.48,4,3,5,435,Loyal Customers,3
+Robert Clark,806,1,196.92,2,1,3,213,Others,0
+Robert Davis,239,1,204.96,4,1,3,413,Others,4
+Robert Dubois,754,1,49.38,2,1,2,212,Others,0
+Robert Garcia,469,1,38.67,3,1,1,311,Others,4
+Robert Harris,182,2,64.69,4,3,2,432,Loyal Customers,3
+Robert Jackson,961,1,143.37,1,1,3,113,Others,0
+Robert Khan,82,3,144.81,5,4,3,543,Loyal Customers,1
+Robert Leroy,120,2,217.86,5,3,4,534,Loyal Customers,3
+Robert Martinez,25,1,410.43,5,1,4,514,Others,4
+Robert Park,71,2,461.54,5,3,4,534,Loyal Customers,3
+Robert Patel,299,1,730.63,4,1,5,415,Big Spenders,4
+Robert Robinson,1028,1,775.8,1,1,5,115,Big Spenders,0
+Robert Rodriguez,100,2,451.99,5,3,4,534,Loyal Customers,3
+Robert Russo,65,1,34.75,5,1,1,511,Others,4
+Robert Sato,9,1,16.06,5,1,1,511,Others,4
+Robert Schmidt,631,1,151.76,2,1,3,213,Others,0
+Robert Sharma,945,1,217.35,1,1,4,114,Others,0
+Robert Smith,912,1,24.14,1,1,1,111,Others,0
+Robert Tanaka,104,1,161.92,5,1,3,513,Others,4
+Robert Taylor,199,2,180.36,4,3,3,433,Loyal Customers,3
+Robert Thomas,144,1,125.54,5,1,3,513,Others,4
+Robert Thompson,592,1,20.52,2,1,1,211,Others,0
+Robert Wang,325,1,229.95,4,1,4,414,Others,4
+Sakura Ahmed,422,1,141.35,3,1,3,313,Others,4
+Sakura Ali,845,1,110.27,1,1,2,112,Others,0
+Sakura Chen,276,1,122.02,4,1,3,413,Others,4
+Sakura Costa,358,1,181.04,3,1,3,313,Others,4
+Sakura Davis,212,2,1744.74,4,3,5,435,Loyal Customers,2
+Sakura Dubois,986,1,1159.91,1,1,5,115,Big Spenders,0
+Sakura Garcia,469,1,12.88,3,1,1,311,Others,4
+Sakura Harris,88,2,870.93,5,3,5,535,Loyal Customers,3
+Sakura Jones,523,2,112.75999999999999,3,3,3,333,Loyal Customers,3
+Sakura Kim,175,1,81.92,4,1,2,412,Others,4
+Sakura Martin,1058,1,69.02,1,1,2,112,Others,0
+Sakura Martinez,1077,1,128.02,1,1,3,113,Others,0
+Sakura Müller,558,1,141.5,3,1,3,313,Others,0
+Sakura Nilsson,112,1,102.78,5,1,2,512,Others,4
+Sakura Oliveira,628,1,96.64,2,1,2,212,Others,0
+Sakura Rodriguez,635,3,161.3,2,4,3,243,At Risk,1
+Sakura Rossi,93,1,176.58,5,1,3,513,Others,4
+Sakura Smith,594,2,473.46,2,3,5,235,At Risk,3
+Sakura Thomas,397,4,1835.02,3,5,5,355,Loyal Customers,1
+Sakura Zhang,285,1,135.82,4,1,3,413,Others,4
+Sarah Brown,274,1,128.97,4,1,3,413,Others,4
+Sarah Chen,522,2,3184.56,3,3,5,335,Loyal Customers,2
+Sarah Clark,115,2,543.56,5,3,5,535,Loyal Customers,3
+Sarah Davis,376,3,254.4,3,4,4,344,Loyal Customers,1
+Sarah Harris,28,2,239.96,5,3,4,534,Loyal Customers,3
+Sarah Hassan,213,1,17.12,4,1,1,411,Others,4
+Sarah Jackson,566,2,1085.95,2,3,5,235,At Risk,3
+Sarah Johansson,388,1,32.95,3,1,1,311,Others,4
+Sarah Johnson,76,2,199.39,5,3,3,533,Loyal Customers,3
+Sarah Khan,484,3,1176.28,3,4,5,345,Loyal Customers,1
+Sarah Kim,78,2,427.73,5,3,4,534,Loyal Customers,3
+Sarah Leroy,239,1,485.4,4,1,5,415,Big Spenders,4
+Sarah Li,816,1,408.07,1,1,4,114,Others,0
+Sarah Miller,465,1,149.36,3,1,3,313,Others,4
+Sarah Moreau,638,1,52.76,2,1,2,212,Others,0
+Sarah Nilsson,36,1,84.85,5,1,2,512,Others,4
+Sarah Patel,464,2,914.69,3,3,5,335,Loyal Customers,3
+Sarah Robinson,600,2,169.34,2,3,3,233,At Risk,3
+Sarah Rossi,191,2,84.3,4,3,2,432,Loyal Customers,3
+Sarah Santos,396,1,375.54,3,1,4,314,Others,4
+Sarah Sharma,292,2,687.53,4,3,5,435,Loyal Customers,3
+Sarah Smith,263,1,7.02,4,1,1,411,Others,4
+Sarah Suzuki,796,1,419.54,2,1,4,214,Others,0
+Sarah Tanaka,238,2,117.78,4,3,3,433,Loyal Customers,3
+Sarah Thompson,754,2,766.33,2,3,5,235,At Risk,3
+Sarah Weber,100,1,602.87,5,1,5,515,Big Spenders,4
+Sarah Zhang,1073,1,185.18,1,1,3,113,Others,0
+Sophie Ahmed,356,1,197.61,3,1,3,313,Others,4
+Sophie Brown,844,1,118.94,1,1,3,113,Others,0
+Sophie Chen,195,2,266.6,4,3,4,434,Loyal Customers,3
+Sophie Clark,3,3,571.4100000000001,5,4,5,545,Champions,1
+Sophie Harris,913,2,152.89999999999998,1,3,3,133,At Risk,0
+Sophie Jackson,278,1,215.05,4,1,3,413,Others,4
+Sophie Johansson,441,1,4.14,3,1,1,311,Others,4
+Sophie Johnson,248,1,8.55,4,1,1,411,Others,4
+Sophie Jones,263,1,89.92,4,1,2,412,Others,4
+Sophie Khan,15,1,343.95,5,1,4,514,Others,4
+Sophie Kim,408,1,34.77,3,1,1,311,Others,4
+Sophie Leroy,84,1,73.71,5,1,2,512,Others,4
+Sophie Li,552,1,66.68,3,1,2,312,Others,0
+Sophie Martin,151,2,560.46,5,3,5,535,Loyal Customers,3
+Sophie Martinez,72,3,1500.83,5,4,5,545,Champions,1
+Sophie Miller,752,1,38.64,2,1,1,211,Others,0
+Sophie Park,1046,1,206.72,1,1,3,113,Others,0
+Sophie Pereira,406,1,336.43,3,1,4,314,Others,4
+Sophie Rossi,246,1,29.71,4,1,1,411,Others,4
+Sophie Sato,148,1,118.42,5,1,3,513,Others,4
+Sophie Schmidt,61,2,426.84000000000003,5,3,4,534,Loyal Customers,3
+Sophie Sharma,115,1,170.05,5,1,3,513,Others,4
+Sophie Tanaka,88,1,414.36,5,1,4,514,Others,4
+Sophie Thomas,992,1,772.8,1,1,5,115,Big Spenders,0
+Sophie Weber,580,1,118.7,2,1,3,213,Others,0
+Sophie White,108,2,225.02999999999997,5,3,4,534,Loyal Customers,3
+Sophie Williams,494,1,37.81,3,1,1,311,Others,4
+Sophie Yamamoto,957,1,134.2,1,1,3,113,Others,0
+Sophie Zhang,51,1,15.08,5,1,1,511,Others,4
+Susan Ali,44,1,241.57,5,1,4,514,Others,4
+Susan Chen,792,1,72.31,2,1,2,212,Others,0
+Susan Davis,1083,1,848.92,1,1,5,115,Big Spenders,0
+Susan Garcia,235,1,6.24,4,1,1,411,Others,4
+Susan Harris,192,1,130.4,4,1,3,413,Others,4
+Susan Hassan,633,1,158.98,2,1,3,213,Others,0
+Susan Jackson,53,2,810.94,5,3,5,535,Loyal Customers,3
+Susan Johansson,1069,1,167.34,1,1,3,113,Others,0
+Susan Kim,1025,1,210.93,1,1,3,113,Others,0
+Susan Kumar,581,1,154.78,2,1,3,213,Others,0
+Susan Laurent,104,1,108.22,5,1,2,512,Others,4
+Susan Leroy,233,2,24.92,4,3,1,431,Loyal Customers,3
+Susan Li,674,1,250.72,2,1,4,214,Others,0
+Susan Miller,910,1,88.43,1,1,2,112,Others,0
+Susan Patel,434,1,41.72,3,1,1,311,Others,4
+Susan Russo,1,1,310.97,5,1,4,514,Others,4
+Susan Schmidt,516,1,225.15,3,1,4,314,Others,4
+Susan Wang,869,1,472.62,1,1,4,114,Others,0
+Susan Weber,25,2,126.5,5,3,3,533,Loyal Customers,3
+Susan White,295,2,490.63,4,3,5,435,Loyal Customers,3
+Susan Yamamoto,54,1,245.38,5,1,4,514,Others,4
+Susan Zhang,687,2,534.53,2,3,5,235,At Risk,3
+Thomas Brown,212,1,303.33,4,1,4,414,Others,4
+Thomas Chen,456,3,743.0,3,4,5,345,Loyal Customers,1
+Thomas Clark,281,1,46.7,4,1,2,412,Others,4
+Thomas Costa,234,2,258.74,4,3,4,434,Loyal Customers,3
+Thomas Ferrari,757,1,59.92,2,1,2,212,Others,0
+Thomas Hassan,94,1,513.14,5,1,5,515,Big Spenders,4
+Thomas Jackson,435,1,36.33,3,1,1,311,Others,4
+Thomas Johnson,439,1,248.51,3,1,4,314,Others,4
+Thomas Laurent,49,2,668.12,5,3,5,535,Loyal Customers,3
+Thomas Li,933,1,25.63,1,1,1,111,Others,0
+Thomas Miller,718,1,28.36,2,1,1,211,Others,0
+Thomas Oliveira,118,3,518.9300000000001,5,4,5,545,Champions,1
+Thomas Patel,1022,1,275.31,1,1,4,114,Others,0
+Thomas Rodriguez,554,3,228.76999999999998,3,4,4,344,Loyal Customers,1
+Thomas Santos,848,1,40.42,1,1,1,111,Others,0
+Thomas Smith,79,2,792.01,5,3,5,535,Loyal Customers,3
+Thomas Suzuki,35,2,372.25,5,3,4,534,Loyal Customers,3
+Thomas Tanaka,315,1,15.32,4,1,1,411,Others,4
+Thomas Thomas,363,1,47.66,3,1,2,312,Others,4
+Thomas Thompson,383,2,207.05,3,3,3,333,Loyal Customers,3
+Thomas Wang,505,1,51.09,3,1,2,312,Others,4
+Thomas Weber,216,1,547.01,4,1,5,415,Big Spenders,4
+Thomas Yamamoto,503,1,59.85,3,1,2,312,Others,4
+Thomas Zhang,233,1,147.53,4,1,3,413,Others,4
+Wei Ali,389,1,136.29,3,1,3,313,Others,4
+Wei Anderson,257,1,242.96,4,1,4,414,Others,4
+Wei Chen,1021,1,523.38,1,1,5,115,Big Spenders,0
+Wei Costa,573,1,38.26,2,1,1,211,Others,0
+Wei Fischer,756,2,105.22999999999999,2,3,2,232,At Risk,3
+Wei Harris,216,2,960.81,4,3,5,435,Loyal Customers,3
+Wei Hassan,756,1,102.21,2,1,2,212,Others,0
+Wei Jackson,61,1,2566.56,5,1,5,515,Big Spenders,2
+Wei Johansson,984,1,49.46,1,1,2,112,Others,0
+Wei Johnson,626,1,331.83,2,1,4,214,Others,0
+Wei Jones,654,1,158.15,2,1,3,213,Others,0
+Wei Khan,443,1,8.54,3,1,1,311,Others,4
+Wei Laurent,170,1,109.84,4,1,2,412,Others,4
+Wei Li,256,4,2042.1399999999999,4,5,5,455,Champions,1
+Wei Martinez,607,1,217.59,2,1,4,214,Others,0
+Wei Moreau,271,2,251.06,4,3,4,434,Loyal Customers,3
+Wei Müller,259,3,311.89,4,4,4,444,Champions,1
+Wei Patel,464,2,149.18,3,3,3,333,Loyal Customers,3
+Wei Rodriguez,613,1,436.05,2,1,4,214,Others,0
+Wei Romano,939,1,140.33,1,1,3,113,Others,0
+Wei Santos,752,2,387.13,2,3,4,234,At Risk,3
+Wei Sato,524,2,729.63,3,3,5,335,Loyal Customers,3
+Wei Sharma,138,1,338.72,5,1,4,514,Others,4
+Wei Smith,786,1,61.65,2,1,2,212,Others,0
+Wei Suzuki,503,1,499.8,3,1,5,315,Big Spenders,4
+Wei Taylor,577,1,390.41,2,1,4,214,Others,0
+Wei Thompson,125,2,155.51999999999998,5,3,3,533,Loyal Customers,3
+Wei Wang,418,1,105.0,3,1,2,312,Others,4
+Wei White,63,1,1118.04,5,1,5,515,Big Spenders,4
+Wei Yamamoto,878,1,215.09,1,1,3,113,Others,0
+Wei Zhang,89,1,128.36,5,1,3,513,Others,4
+William Ahmed,722,1,264.98,2,1,4,214,Others,0
+William Ali,55,1,408.32,5,1,4,514,Others,4
+William Chen,136,3,216.18,5,4,4,544,Champions,1
+William Clark,663,2,108.74,2,3,2,232,At Risk,3
+William Ferrari,431,2,987.18,3,3,5,335,Loyal Customers,3
+William Garcia,197,1,16.16,4,1,1,411,Others,4
+William Hassan,937,1,21.86,1,1,1,111,Others,0
+William Khan,224,1,30.06,4,1,1,411,Others,4
+William Kim,714,2,271.07000000000005,2,3,4,234,At Risk,3
+William Martin,126,1,18.64,5,1,1,511,Others,4
+William Martinez,172,2,107.88,4,3,2,432,Loyal Customers,3
+William Miller,756,1,59.74,2,1,2,212,Others,0
+William Moreau,521,1,43.48,3,1,1,311,Others,4
+William Nilsson,1004,1,268.98,1,1,4,114,Others,0
+William Robinson,159,2,322.89,5,3,4,534,Loyal Customers,3
+William Rodriguez,75,1,29.3,5,1,1,511,Others,4
+William Romano,473,1,104.65,3,1,2,312,Others,4
+William Sato,45,1,278.17,5,1,4,514,Others,4
+William Sharma,1064,1,186.5,1,1,3,113,Others,0
+William Smith,662,1,10.33,2,1,1,211,Others,0
+William Wang,266,1,251.86,4,1,4,414,Others,4
+William Yamamoto,820,1,619.17,1,1,5,115,Big Spenders,0
+William Zhang,228,1,28.62,4,1,1,411,Others,4
+Xiao Ali,645,1,838.3,2,1,5,215,Big Spenders,0
+Xiao Brown,162,1,576.5,5,1,5,515,Big Spenders,4
+Xiao Davis,8,1,121.12,5,1,3,513,Others,4
+Xiao Ferrari,42,2,90.2,5,3,2,532,Loyal Customers,3
+Xiao Harris,765,1,18.28,2,1,1,211,Others,0
+Xiao Jackson,60,1,48.46,5,1,2,512,Others,4
+Xiao Johansson,17,1,9.32,5,1,1,511,Others,4
+Xiao Johnson,561,1,74.88,2,1,2,212,Others,0
+Xiao Kumar,575,1,32.28,2,1,1,211,Others,0
+Xiao Laurent,862,1,98.61,1,1,2,112,Others,0
+Xiao Martin,473,1,189.41,3,1,3,313,Others,4
+Xiao Robinson,4,2,199.66,5,3,3,533,Loyal Customers,3
+Xiao Rodriguez,269,2,71.9,4,3,2,432,Loyal Customers,3
+Xiao Romano,30,2,163.21,5,3,3,533,Loyal Customers,3
+Xiao Santos,130,1,879.9,5,1,5,515,Big Spenders,4
+Xiao Sharma,240,1,29.71,4,1,1,411,Others,4
+Xiao Smith,888,1,17.02,1,1,1,111,Others,0
+Xiao Taylor,926,1,143.72,1,1,3,113,Others,0
+Xiao Wang,833,1,231.96,1,1,4,114,Others,0
+Xiao Weber,291,1,32.46,4,1,1,411,Others,4
+Xiao White,254,1,415.65,4,1,4,414,Others,4
+Yuki Chen,713,1,20.84,2,1,1,211,Others,0
+Yuki Costa,366,2,128.6,3,3,3,333,Loyal Customers,3
+Yuki Ferrari,697,1,343.07,2,1,4,214,Others,0
+Yuki Johnson,583,1,135.89,2,1,3,213,Others,0
+Yuki Kim,7,2,311.13,5,3,4,534,Loyal Customers,3
+Yuki Kumar,1063,1,989.39,1,1,5,115,Big Spenders,0
+Yuki Martin,693,1,269.56,2,1,4,214,Others,0
+Yuki Miller,93,1,113.45,5,1,3,513,Others,4
+Yuki Patel,1036,1,627.38,1,1,5,115,Big Spenders,0
+Yuki Pereira,472,1,59.06,3,1,2,312,Others,4
+Yuki Robinson,152,1,109.42,5,1,2,512,Others,4
+Yuki Rodriguez,848,1,144.72,1,1,3,113,Others,0
+Yuki Sharma,448,1,115.27,3,1,3,313,Others,4
+Yuki Suzuki,198,1,25.69,4,1,1,411,Others,4
+Yuki Thomas,394,1,379.59,3,1,4,314,Others,4
+Yuki Thompson,565,1,6.93,2,1,1,211,Others,0
+Yuki Zhang,851,1,12.77,1,1,1,111,Others,0
+Zara Anderson,505,1,313.98,3,1,4,314,Others,4
+Zara Brown,1084,1,15.82,1,1,1,111,Others,0
+Zara Chen,625,1,18.5,2,1,1,211,Others,0
+Zara Clark,472,1,155.86,3,1,3,313,Others,4
+Zara Costa,1057,1,1142.37,1,1,5,115,Big Spenders,0
+Zara Davis,367,1,22.05,3,1,1,311,Others,4
+Zara Ferrari,939,1,58.41,1,1,2,112,Others,0
+Zara Fischer,422,1,44.69,3,1,1,311,Others,4
+Zara Harris,472,1,314.5,3,1,4,314,Others,4
+Zara Hassan,437,1,13.36,3,1,1,311,Others,4
+Zara Kim,941,1,436.15,1,1,4,114,Others,0
+Zara Leroy,760,1,427.35,2,1,4,214,Others,0
+Zara Miller,237,2,445.73,4,3,4,434,Loyal Customers,3
+Zara Moreau,819,1,6.83,1,1,1,111,Others,0
+Zara Müller,711,1,148.25,2,1,3,213,Others,0
+Zara Nilsson,764,2,352.59000000000003,2,3,4,234,At Risk,3
+Zara Oliveira,91,1,308.79,5,1,4,514,Others,4
+Zara Patel,985,1,433.94,1,1,4,114,Others,0
+Zara Rodriguez,939,2,269.25,1,3,4,134,At Risk,0
+Zara Smith,745,1,11.71,2,1,1,211,Others,0
+Zara Suzuki,65,2,517.37,5,3,5,535,Loyal Customers,3
+Zara Thomas,450,1,95.53,3,1,2,312,Others,4
+Zara Wang,83,1,25.37,5,1,1,511,Others,4
+Zara Weber,382,1,47.46,3,1,2,312,Others,4
+Zara White,597,2,94.52000000000001,2,3,2,232,At Risk,3
+Zara Williams,97,2,1158.5,5,3,5,535,Loyal Customers,3
